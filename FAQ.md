@@ -1,5 +1,3 @@
-# Frequently asked questions
-
 #### ❓ _Do you have a question that isn't covered here? Raise it in [**Carbon Hack Discussions**](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything)._
 
 ## What is CarbonHack? 
