@@ -1,6 +1,6 @@
 #### ❓ _Do you have a question that isn't covered here? Raise it in [**Discussions**](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything)_ ❓
 
-* Carbon Hack 2024
+* [Carbon Hack 2024](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#carbon-hack-2024)
 * Participation
 * Impact Framework
 
