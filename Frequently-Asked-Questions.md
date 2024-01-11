@@ -1,4 +1,4 @@
-#### ❓ _Do you have a question that isn't covered here? Raise it in [**Carbon Hack Discussions**](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything)._
+#### ❓ _Do you have a question that isn't covered here? Raise it in [**Discussions**](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything)_ ❓
 
 ## What is CarbonHack? 
 CarbonHack is a global contest for developers who want to make a difference in the fight against climate change. It challenges participants to use the Impact Framework, a tool that allows measuring and calculating the environmental impact of software.
