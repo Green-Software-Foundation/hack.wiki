@@ -6,4 +6,8 @@ Hacking starts in
 
 ---
 
-* Add links to all pages
+* Link to page
+* Link to page
+* Link to page
+* Link to page
+* Link to page
