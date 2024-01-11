@@ -20,7 +20,7 @@ We have single sponsorship package of **$5,000**. This comes with the following 
 - Mentions in social media campaign
 - Feature during the main award ceremony
 
-For more details please review the [Sponsorship Prospectus](https://github.com/Green-Software-Foundation/hack/blob/main/Files/CarbonHack24-Sponsorship.pdf).
+For more details please review the [Sponsorship Prospectus](https://github.com/Green-Software-Foundation/hack/blob/b625471539daeeb75b60985079918ae604e9923a/assets/CarbonHack24-Sponsorship.pdf).
 
 ## ⭐️ Ready to Sponsor? ⭐️
 
