@@ -36,6 +36,13 @@ Absolutely! We recommend that folks work as part of teams which allows a range o
 
 Full rules will be published in January 2024 and will be found at https://github.com/Green-Software-Foundation/hack/wiki/Rules. 
 
+## What licence should my project use?
+
+We expect all submitted projects to Open Source software, with any source code published and made available to the public, enabling anyone to copy, modify and redistribute the solution.
+
+* Software projects should use the [The MIT License](https://opensource.org/license/mit/)
+* Content or document projects should use [Creative Commons Attribution 4.0 International Public License](https://creativecommons.org/licenses/by/4.0/)
+
 ## What are the prizes for Carbon Hack 2024?
 
 Carbon Hack 2024 offers prizes in a selection of different categories. [Read about the prizes and judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes).
