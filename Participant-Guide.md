@@ -14,7 +14,11 @@ This document is intended as a guide for hack participants. There may be further
 * Ask a question about the hack
 
 
+## Important Dates
 
+* Register from
+* Submit by
+* Prizes announced
 
 ## I've got an idea, is it any good?
 
