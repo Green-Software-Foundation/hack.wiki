@@ -14,16 +14,7 @@ This document is intended as a guide for hack participants. There may be further
 * Ask a question about the hack
 
 
-## What is Impact Framework?
-[Impact Framework (IF)](https://if.greensoftware.foundation) aims to make the environmental impacts of software easier to calculate and share.
 
-IF allows you to calculate the environmental impacts, such as carbon, of your software applications without writing any code. All you have to do is write a simple manifest file, known as an `impl` and IF handles the rest.
-
-The project is entirely open source and composability is a core design principle - we want you to be able to create your own models and plug them in to our framework, or pick from a broad universe of open source models created by others.
-
-For **Carbon Hack** we are challenging participants to build solutions that align to and extend the capability of IF. 
-
-[Post your project team issue](https://github.com/Green-Software-Foundation/hack/issues/new/choose) and add some questions, the IF core team will come and review and offer their feedback. We want you all to be successful. There are also project suggestions that are seeded in the respository which the IF team has already vetted so if you base you project on one of those you know you are in a good position to win the hackathon.
 
 ## I've got an idea, is it any good?
 
@@ -38,6 +29,8 @@ We will soon be updating this section with specific guidance per category. In th
 - **Idea validation**: To validate your idea, you should use the IF tools and resources to estimate the environmental impact of your software solution and compare it with the baseline or alternative solutions. You should also seek feedback from your peers, mentors, and experts on the Carbon Hack 24 platform and community.
 
 ## Idea > Project
+
+[Post your project team issue](https://github.com/Green-Software-Foundation/hack/issues/new/choose) and add some questions, the IF core team will come and review and offer their feedback. We want you all to be successful. There are also project suggestions that are seeded in the respository which the IF team has already vetted so if you base you project on one of those you know you are in a good position to win the hackathon.
 
 ## What prize category should we go for?
 There are four prize categories for Carbon Hack 24: https://github.com/Green-Software-Foundation/hack/wiki/Prizes
