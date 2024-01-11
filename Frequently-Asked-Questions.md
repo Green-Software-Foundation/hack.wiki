@@ -1,40 +1,49 @@
 #### ❓ _Do you have a question that isn't covered here? Raise it in [**Discussions**](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything)_ ❓
 
-## What is CarbonHack? 
-CarbonHack is a global contest for developers who want to make a difference in the fight against climate change. It challenges participants to use the Impact Framework, a tool that allows measuring and calculating the environmental impact of software.
+## What is Carbon Hack 2024? 
 
-## When and where is CarbonHack 2024? 
-CarbonHack 2024 will take place from 18th March to 8th April 2024. It is an online event, so you can join from anywhere in the world so long as the rules are followed.
+Carbon Hack 2024 is a global contest for developers who want to make a difference in the **fight against climate change**. It challenges participants to use the Impact Framework, a tool that allows measuring and calculating the environmental impact of software.
 
-## What is the theme of CarbonHack 2024? 
-The theme of CarbonHack 2024 is measurement. We want to see how you can use the Impact Framework to measure the carbon emissions, water consumption, or any other environmental impact of software. You can also create models, manifest files, content, or contributions to the framework itself.
+## When and where is Carbon Hack 2024? 
 
-## How can I participate in CarbonHack 2024? 
-To participate in CarbonHack 2024, you need to register on the CarbonHack website. You can form a team of up to 5 people. You can also use the matchmaking process to find new teammates. You will also need to install the Impact CLI and have access to the Impact Framework repository.
+CarbonHack 2024 will take place from **18th March to 8th April 2024**. It is a virtual event, so you can join from anywhere in the world.
 
-## What are the prizes for CarbonHack 2024? 
-CarbonHack 2024 offers prizes in different categories, such as:
+## What is the theme of Carbon Hack 2024? 
 
-- Beyond Carbon: for submissions that demonstrate the application of the Impact Framework beyond carbon, such as water, death, or any other environmental impact.
+The theme of Carbon Hack 2024 is measurement. We want to see how you can use the [Impact Framework](https://if.greensoftware.foundation/) to measure the carbon emissions, water consumption, or any other environmental impact of software. You can also create models, manifest files, content, or contributions to the framework itself.
 
-- Best Manifest File: for submissions that show the complexity, flexibility, reusability, and uniqueness of the manifest file, which contains the input data, models, and configuration for the impact calculation.
+## What is Impact Framework?
 
-- Best Model: for submissions that create a new model or improve an existing one, that can be used for a broad set of use cases, support other models in the pipeline, and open the doors to new applications.
+[Impact Framework (IF)](https://if.greensoftware.foundation) aims to make the environmental impacts of software easier to calculate and share.
 
-- Best Contribution to the Framework: for submissions that contribute code to the Impact Framework repository, that meet or exceed the existing requirements, and that add value to the framework.
+IF allows you to calculate the environmental impacts, such as carbon, of your software applications without writing any code. All you have to do is write a simple manifest file, known as an `impl` and IF handles the rest.
 
-- Best Content: for submissions that create content (such as blog posts, videos, podcasts, etc.) that explain, promote, or showcase the Impact Framework to a wide audience.
+The project is entirely open source and composability is a core design principle - we want you to be able to create your own models and plug them in to our framework, or pick from a broad universe of open source models created by others.
 
-- Best Undergraduate: for submissions from participants who are undergraduate students.
+**For Carbon Hack we are challenging participants to build solutions that align to and extend the capability of IF.**
 
-## Can individuals take part in CarbonHack?
-Absolutely! We usually recommend that folks work as part of teams which allows a range of different talents to be brought to the project, but there is no restriction on individual participation and indeed, individuals have won prizes in CarbonHack in the past. 
+## How can I participate in Carbon Hack 2024? 
+
+To participate in Carbon Hack 2024, you first need to join the newsletter on the [Carbon Hack website](https://hack.greensoftware.foundation/). You can then gather a team of up to 5 people and figure out what you will build. You can also use the matchmaking process to find new teammates. 
+
+## What are the prizes for Carbon Hack 2024? 
+
+Carbon Hack 2024 offers prizes in a selection of different categories. [Read about the prizes and judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes).
+
+## Can individuals take part in Carbon Hack?
+
+Absolutely! We recommend that folks work as part of teams which allows a range of different talents to be brought to the project, but there is no restriction on individual participation and indeed, individuals have previously won prizes in Carbon Hack. 
 
 ## Who are the judges for CarbonHack 2024?
-Judges are drawn from the organizations sponsoring CarbonHack 2024, as well as key stakeholders from the Green Software Foundation. A full list will be published when the hack begins. 
 
-## What are the rules and guidelines for CarbonHack 2024?
+Judges are drawn from the organizations sponsoring Carbon Hack 2024, as well as key stakeholders from the [Green Software Foundation](https://greensoftware.foundation/). A full list will be published when the hack begins. 
+
+## What are the rules and guidelines for Carbon Hack 2024?
 Full rules will be published in January 2024 and will be found at https://grnsft.org/hack/rules. 
 
 ## What do we want to emerge from the Hackathon? 
 Our vision for the Hackathon is to unleash the creative potential of developers who care about the planet and want to make a difference. We believe that software can be a powerful tool for reducing carbon emissions and promoting sustainability, and we want to celebrate the innovative solutions that you will create and share with the world. By participating in the Hackathon, you are not only demonstrating your skills and passion, but also inspiring others to join the Green Software movement and make an impact for the future.
+
+# IF pre-reqs
+
+You will also need to install the Impact CLI and have access to the Impact Framework repository.
