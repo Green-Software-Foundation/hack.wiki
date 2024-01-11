@@ -1,8 +1,8 @@
 #### ❓ _Do you have a question that isn't covered here? Raise it in [**Discussions**](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything)_ ❓
 
 * [Carbon Hack 2024](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#carbon-hack-2024)
-* Participation
-* Impact Framework
+* [Participation](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#participation)
+* [Impact Framework](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#impact-framework)
 
 # Carbon Hack 2024
 
@@ -32,7 +32,7 @@ Judges are drawn from the organizations sponsoring Carbon Hack 2024, as well as 
 
 Our vision is to unleash the creative potential of developers who care about the planet and want to make a difference. We believe that software can be a powerful tool for reducing carbon emissions and promoting sustainability, and we want to celebrate the innovative solutions that you will create and share with the world. By participating in the Hackathon, you are not only demonstrating your skills and passion, but also inspiring others to join the Green Software movement and make an impact for the future.
 
-# Participating
+# Participation
 
 ## How can I participate in Carbon Hack 2024? 
 
