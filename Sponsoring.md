@@ -1,5 +1,3 @@
-# Sponsor Guide
-
 In 2024, Carbon Hack is about how we measure the environmental impact of software. Developers and engineers will compete to showcase their best application of Impact Framework in measuring software to reduce the ecological footprint of software.
 
 Our **sponsors** are key to the success of Carbon Hack 2024.
