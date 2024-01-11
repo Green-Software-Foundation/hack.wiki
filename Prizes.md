@@ -16,7 +16,7 @@ Best contribution to the Impact Framework tool itself. Adding a new feature or e
 
 We are also keen to broaden the opportunities for those who are studying so have a specific prize for Undergraduate Students, drawn from across the main categories.
 
-# Judging Criteria
+## Judging Criteria
 
 Further details on the judging criteria will be announced soon.
 
