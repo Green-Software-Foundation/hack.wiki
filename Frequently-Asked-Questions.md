@@ -24,6 +24,14 @@ The project is entirely open source and composability is a core design principle
 
 To work with IF, you will also need to install the Impact CLI and have access to the Impact Framework repository.
 
+## What are the prizes for Carbon Hack 2024?
+
+Carbon Hack 2024 offers prizes in a selection of different categories. [Read about the prizes and judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes).
+
+## Who are the judges for 2024?
+
+Judges are drawn from the organizations sponsoring Carbon Hack 2024, as well as key stakeholders from the [Green Software Foundation](https://greensoftware.foundation/). A full list will be published when the hack begins. 
+
 ## How can I participate in Carbon Hack 2024? 
 
 To participate in Carbon Hack 2024, you first need to join the newsletter on the [Carbon Hack website](https://hack.greensoftware.foundation/). You can then gather a team of up to 5 people and figure out what you will build. You can also use the matchmaking process to find new teammates. 
@@ -36,20 +44,12 @@ Absolutely! We recommend that folks work as part of teams which allows a range o
 
 Full rules will be published in January 2024 and will be found at https://github.com/Green-Software-Foundation/hack/wiki/Rules. 
 
-## What licence should my project use?
+## Does my projects need to be Open Source? What licence should they use?
 
-We expect all submitted projects to Open Source software, with any source code published and made available to the public, enabling anyone to copy, modify and redistribute the solution.
+We expect all submitted projects to be Open Source, with any assets published and made available to the public, enabling anyone to copy, modify and redistribute the solution.
 
 * Software projects should use the [The MIT License](https://opensource.org/license/mit/)
 * Content or document projects should use [Creative Commons Attribution 4.0 International Public License](https://creativecommons.org/licenses/by/4.0/)
-
-## What are the prizes for Carbon Hack 2024?
-
-Carbon Hack 2024 offers prizes in a selection of different categories. [Read about the prizes and judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes).
-
-## Who are the judges for 2024?
-
-Judges are drawn from the organizations sponsoring Carbon Hack 2024, as well as key stakeholders from the [Green Software Foundation](https://greensoftware.foundation/). A full list will be published when the hack begins. 
 
 ## What do we want to emerge from the Hackathon?
 
