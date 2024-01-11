@@ -1,5 +1,3 @@
-# Prizes
-
 In 2024, Carbon Hack is about how we measure the environmental impact of software, with all hack projects being linked to the Impact Framework.
 
 After the hackathon ends on 8th April 2024, our judges will work to award cash prizes across 4 key areas. These are
