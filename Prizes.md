@@ -1,4 +1,4 @@
-After the hackathon ends on 8th April 2024, our judges will work to award **cash prizes across 4 key areas**. 
+After the hackathon ends on 8th April 2024, our judges will work to award **cash prizes across key areas**. 
 
 ### 💧 Beyond Carbon
 Any submission that demonstrates the application of Impact Framework beyond carbon. (e.g. water, waste, air quality).
@@ -20,5 +20,4 @@ We are also keen to broaden the opportunities for those who are studying so have
 
 Further details on the judging criteria will be announced soon.
 
-In relation to sponsoring organizations that have teams participate in the hackathon. To ensure fairness and maintain the integrity of the  hack, judges will be asked to recuse themselves from scoring where their organization is concerned.†emo
-
+In relation to sponsoring organizations that have teams participate in the hackathon. To ensure fairness and maintain the integrity of the  hack, judges will be asked to recuse themselves from scoring where their organization is concerned.
