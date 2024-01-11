@@ -1,6 +1,4 @@
-In 2024, Carbon Hack is about how we measure the environmental impact of software, with all hack projects being linked to the Impact Framework.
-
-After the hackathon ends on 8th April 2024, our judges will work to award cash prizes across 4 key areas. These are
+After the hackathon ends on 8th April 2024, our judges will work to award **cash prizes across 4 key areas**. 
 
 ### 💧 Beyond Carbon
 Any submission that demonstrates the application of Impact Framework beyond carbon. (e.g. water, waste, air quality).
@@ -18,7 +16,7 @@ Best contribution to the Impact Framework tool itself. Adding a new feature or e
 
 We are also keen to broaden the opportunities for those who are studying so have a specific prize for Undergraduate Students, drawn from across the main categories.
 
-## Judging Criteria
+# Judging Criteria
 
 Further details on the judging criteria will be announced soon.
 
