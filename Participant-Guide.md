@@ -2,6 +2,18 @@ Welcome to Carbon Hack 2024, it's great that you're interested in taking part.
 
 This document is intended as a guide for hack participants. There may be further questions covered in the [FAQ](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions).
 
+# Participant process
+
+* Pitch and gather feedback on a project idea
+* Recruit people for my project
+* Register my project team
+  * Prize category
+  * Share details of the project that I and my team plan to work on
+* Find a team to join
+* Submit my project for judging
+* Ask a question about the hack
+
+
 ## What is Impact Framework?
 [Impact Framework (IF)](https://if.greensoftware.foundation) aims to make the environmental impacts of software easier to calculate and share.
 
@@ -34,11 +46,14 @@ To select the prize category that best suits your project, consider the followin
 
 - What is the **goal** of your project?
 - What are the main **strengths** of the project and your team?
-- What is the main challenge of your idea?**: Is it the relevance, the feasibility, the scalability, or the replicability of your idea?
-- Ask initial questions in your project issue** and the hackathon team will make sure to highlight them to the IF team to help answer.
-- If you have broader questions** or want to get feedback from the community ask in the [ask anything channel](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything) in the discussions forum. We would rather you asked questions publically as that helps the most people.
+- What is the main challenge of your idea? Is it the relevance, the feasibility, the scalability, or the replicability of your idea?
 
-After submitting a project you and all of your team will be added to a mail thread with the hackathon leaders, if you have any quetions you can ask there as well.
+### Still not sure?
+
+Ask questions in your project issue and the hackathon team will do they best to guide you.
+
+
+
 
  
 
@@ -63,3 +78,12 @@ After submitting a project you and all of your team will be added to a mail thre
     - **Hack Guidance**: This repo will be regularly updated with guidance on how to participate in Carbon Hack 24, such as the timeline, the rules, the judging criteria, and the tips and tricks.
     - **Platform and resources**: You already have access to the Carbon Hack 24 GitHub repo and the IF tools and resources to help you develop your project and measure its impact.
     - **Access to expertise and community**: You will get access to expertise from the IF team, and to the community of participants, mentors, and organizers of Carbon Hack 24. You will also get invitations to the events and activities organized by the GSF for Carbon Hack 24.
+
+
+
+
+## ???
+
+If you have broader questions** or want to get feedback from the community ask in the [ask anything channel](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything) in the discussions forum. We would rather you asked questions publically as that helps the most people.
+
+After submitting a project you and all of your team will be added to a mail thread with the hackathon leaders, if you have any quetions you can ask there as well.
