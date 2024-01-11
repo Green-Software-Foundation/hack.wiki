@@ -1,5 +1,11 @@
 #### ❓ _Do you have a question that isn't covered here? Raise it in [**Discussions**](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything)_ ❓
 
+* Carbon Hack 2024
+* Participation
+* Impact Framework
+
+# Carbon Hack 2024
+
 ## What is Carbon Hack 2024? 
 
 Carbon Hack 2024 is a global hackathon for developers who want to make a difference in the **fight against climate change**. It challenges participants to use the Impact Framework, a tool that allows measuring and calculating the environmental impact of software.
@@ -14,16 +20,6 @@ The theme of Carbon Hack 2024 is measurement. We want to see how you can use the
 
 **For Carbon Hack we are challenging participants to build solutions that align to and extend the capability of IF.**
 
-## What is Impact Framework?
-
-[Impact Framework (IF)](https://if.greensoftware.foundation) aims to make the environmental impacts of software easier to calculate and share.
-
-IF allows you to calculate the environmental impacts, such as carbon, of your software applications without writing any code. All you have to do is write a simple manifest file, known as an `impl` and IF handles the rest.
-
-The project is entirely open source and composability is a core design principle - we want you to be able to create your own models and plug them in to our framework, or pick from a broad universe of open source models created by others.
-
-To work with IF, you will also need to install the Impact CLI and have access to the Impact Framework repository.
-
 ## What are the prizes for Carbon Hack 2024?
 
 Carbon Hack 2024 offers prizes in a selection of different categories. [Read about the prizes and judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes).
@@ -31,6 +27,12 @@ Carbon Hack 2024 offers prizes in a selection of different categories. [Read abo
 ## Who are the judges for 2024?
 
 Judges are drawn from the organizations sponsoring Carbon Hack 2024, as well as key stakeholders from the [Green Software Foundation](https://greensoftware.foundation/). A full list will be published when the hack begins. 
+
+## What do we want to emerge from the Hackathon?
+
+Our vision is to unleash the creative potential of developers who care about the planet and want to make a difference. We believe that software can be a powerful tool for reducing carbon emissions and promoting sustainability, and we want to celebrate the innovative solutions that you will create and share with the world. By participating in the Hackathon, you are not only demonstrating your skills and passion, but also inspiring others to join the Green Software movement and make an impact for the future.
+
+# Participating
 
 ## How can I participate in Carbon Hack 2024? 
 
@@ -40,10 +42,6 @@ To participate in Carbon Hack 2024, you first need to join the newsletter on the
 
 Absolutely! We recommend that folks work as part of teams which allows a range of different talents to be brought to the project, but there is no restriction on individual participation and indeed, individuals have previously won prizes in Carbon Hack. 
 
-## What are the rules and guidelines for Carbon Hack 2024?
-
-Full rules will be published in January 2024 and will be found at https://github.com/Green-Software-Foundation/hack/wiki/Rules. 
-
 ## Does my projects need to be Open Source? What licence should they use?
 
 We expect all submitted projects to be Open Source, with any assets published and made available to the public, enabling anyone to copy, modify and redistribute the solution.
@@ -51,6 +49,18 @@ We expect all submitted projects to be Open Source, with any assets published an
 * Software projects should use the [The MIT License](https://opensource.org/license/mit/)
 * Content or document projects should use [Creative Commons Attribution 4.0 International Public License](https://creativecommons.org/licenses/by/4.0/)
 
-## What do we want to emerge from the Hackathon?
+## What are the rules and guidelines for Carbon Hack 2024?
 
-Our vision is to unleash the creative potential of developers who care about the planet and want to make a difference. We believe that software can be a powerful tool for reducing carbon emissions and promoting sustainability, and we want to celebrate the innovative solutions that you will create and share with the world. By participating in the Hackathon, you are not only demonstrating your skills and passion, but also inspiring others to join the Green Software movement and make an impact for the future.
+Full rules will be published in January 2024 and will be found at https://github.com/Green-Software-Foundation/hack/wiki/Rules. 
+
+# Impact Framework
+
+## What is Impact Framework?
+
+[Impact Framework (IF)](https://if.greensoftware.foundation) aims to make the environmental impacts of software easier to calculate and share.
+
+IF allows you to calculate the environmental impacts, such as carbon, of your software applications without writing any code. All you have to do is write a simple manifest file, known as an `impl` and IF handles the rest.
+
+The project is entirely open source and composability is a core design principle - we want you to be able to create your own models and plug them in to our framework, or pick from a broad universe of open source models created by others.
+
+To work with IF, you will also need to install the Impact CLI and have access to the Impact Framework repository.
