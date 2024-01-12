@@ -1,3 +1,7 @@
+---
+> **THIS PAGE IS VERY MUCH A WORK IN PROGRESS**
+---
+
 Welcome to Carbon Hack 2024, it's great that you're interested in taking part. 
 
 This document is intended as a guide for hack participants. There may be further questions covered in the [FAQ](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions).
