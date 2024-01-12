@@ -5,6 +5,8 @@ Here are some ways you can help:
 ## Spread the word
 We will be publishing a resource pack on this page in due course, so that you can spread the word within your organization/university, your community and your social media networks. 
 
+[ADD LINKS TO SOCIAL MEDIA ASSETS]
+
 ## Submitting project ideas
 Our Impact Framework team have put together a handy template to submit your ideas for participants to choose from.
 
