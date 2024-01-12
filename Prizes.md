@@ -12,9 +12,9 @@ Best piece of content published about Impact Framework, an article, tutorial, vi
 ### ✨ Best Contribution to the Framework
 Best contribution to the Impact Framework tool itself. Adding a new feature or enhancing an existing one.
 
-### 🎓 Best Undergraduate
+### 🎓 Best Undergraduate & Under 18
 
-We are also keen to broaden the opportunities for those who are studying so have a specific prize for Undergraduate Students, drawn from across the main categories.
+We are also keen to broaden the opportunities for those who are studying so have specific prizes for Undergraduate Students and Under 18s, drawn from across the main categories.
 
 ## Judging Criteria
 
