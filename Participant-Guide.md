@@ -90,3 +90,14 @@ Ask questions in your project issue and the hackathon team will do they best to 
 If you have broader questions** or want to get feedback from the community ask in the [ask anything channel](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything) in the discussions forum. We would rather you asked questions publically as that helps the most people.
 
 After submitting a project you and all of your team will be added to a mail thread with the hackathon leaders, if you have any quetions you can ask there as well.
+
+
+## Submitting project ideas
+Our Impact Framework team have put together a handy template to submit your ideas for participants to choose from.
+
+Follow these steps:
+
+1. Check out the prize categories so that your idea can be clearly aligned to one. 
+2. Familiarize yourself with the [Impact Framework documentation](https://if.greensoftware.foundation/overview), so that your idea is workable within the capabilities of IF.
+3. Review the current [open ideas](https://github.com/Green-Software-Foundation/hack/issues?q=is%3Aopen+is%3Aissue+label%3Aidea).
+4. Submit an idea using the [Idea Template](https://github.com/Green-Software-Foundation/hack/issues/new/choose) in this reponsitory.
