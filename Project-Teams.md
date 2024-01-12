@@ -1,6 +1,6 @@
-This page will be updated once teams are able to register their projects.
+This page will be updated after 18 March once teams are able to register their projects.
 
-Details of the projects can be found in the [Issues section of the repository](https://github.com/Green-Software-Foundation/hack/issues).
+Full details of the projects can be found in the [Issues section of the repository](https://github.com/Green-Software-Foundation/hack/issues).
 
 | Team | Project | Category | Link |
 |---|---|---|---|
