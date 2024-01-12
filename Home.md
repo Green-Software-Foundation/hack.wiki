@@ -11,3 +11,32 @@
 * Link to page
 * Link to page
 * Link to page
+
+---
+
+## Important Dates
+
+- Project **registration opens** on 22 January 2024
+- **Hacking starts** on 18 March 2024
+- **Hacking finishes** on 8 April 2024
+- **Awards ceremony** on 18 April
+
+| Date | Event|
+|---|---|
+| January 15 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
+| **January 22** | **Project registration opens** |
+| January 22 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
+| January 29 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
+| February 5 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
+| February 12 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
+| February 19 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
+| February 26 | Live Hackathon Prep and Q&A Session focused on team-building and match-making |
+| March 4 | Live Hackathon Prep and Q&A Session covering award categories |
+| March 11 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
+| **March 18** | **Hackathon begins!** |
+| March 25 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
+| April 1 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
+| **April 8** | **End of Hackathon** |
+| April 9 | Shortlisting submissions |
+| April 12 | Judges deliberate and cast their vote |
+| **April 18** | **Closing event and awards ceremony** |
