@@ -13,8 +13,8 @@ Further pages can be found in the sidebar.
 ## Important Dates
 
 - Project **registration opens** on 22 January 2024
-- **Hacking starts** on 18 March 2024
-- **Hacking finishes** on 8 April 2024
+- **Hacking starts** on 18 March
+- **Hacking finishes** on 8 April
 - **Awards ceremony** on 18 April
 
 | Date | Event|
