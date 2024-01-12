@@ -20,6 +20,8 @@ This document is intended as a guide for hack participants. There may be further
 * Submit by
 * Prizes announced
 
+## Hackathon Prep Sessions
+
 ## I've got an idea, is it any good?
 
 We will soon be updating this section with specific guidance per category. In the time being, consider the below:
