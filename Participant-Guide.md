@@ -74,6 +74,11 @@ After submitting a project you and all of your team will be added to a mail thre
 
 ## Submit your project for judging
 
+# Communication / Keeping in touch
+
+* Mailing list
+* Individual email thread
+
 # How can I find a team to join?
 
 # How can I get help with my project?
@@ -90,3 +95,12 @@ If you have broader questions** or want to get feedback from the community ask i
 Join us every Monday, 2:30 PM GMT for our regular livestream which explains how the Impact Framework works and shares hack project ideas.
 
 https://grnsft.org/hack/live/landing-page
+
+---
+
+> Dates, participation process, support process, Process for individuals, 
+
+[reference](https://hackathon.guide/#:~:text=Participants%20typically%20form%20groups%20of,but%20also%20for%20all%20participants.)
+[reference](https://www.bellingcat.com/app/uploads/2023/03/Bellingcat-Hackathon-Participant-Guide-Mar23.pdf)
+[reference](https://medium.com/@OneBlockplus/participants-guide-the-most-complete-hackathon-technical-resource-is-waiting-to-pick-6ece389f11cf)
+[reference](https://cmip6moap.github.io/resources/)
