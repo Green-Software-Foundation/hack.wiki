@@ -5,7 +5,7 @@ Here are some ways you can help:
 ## Spread the word
 We will be publishing a resource pack on this page in due course, so that you can spread the word within your organization/university, your community and your social media networks. 
 
-We have a [selection of social cards](https://github.com/Green-Software-Foundation/hack/tree/main/assets/social-cards) that you can share on Social Media. The official hashtag for the launch is **#CarbonHack24 **
+We have a [selection of social cards](https://github.com/Green-Software-Foundation/hack/tree/main/assets/social-cards) that you can share on Social Media. The official hashtag for the launch is #CarbonHack24.
 
 ## Submitting project ideas
 Our Impact Framework team have put together a handy template to submit your ideas for participants to choose from.
