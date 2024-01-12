@@ -1,2 +1,2 @@
-This page will be updated once teams are able to submit their projects.
+This page will be updated once teams are able to register their projects.
 
