@@ -3,9 +3,19 @@ Carbon Hack is nothing without a passionate community of **supporters**, drawn f
 Here are some ways you can help: 
 
 ## Spread the word
-We will be publishing a resource pack on this page in due course, so that you can spread the word within your organization/university, your community and your social media networks. 
 
-We have a [selection of social cards](https://github.com/Green-Software-Foundation/hack/tree/main/assets/social-cards) that you can share on Social Media. The official hashtag is **#CarbonHack24**.
+We hope you’re just as excited about your participation as we are! We want you to BE LOUD on social media. Feel free to make the draft posts shared below your own, and use the image cards provided to support your outreach! 
+
+The official hashtag is **#CarbonHack24**.
+
+LinkedIn:
+> Guess what! I’m diving into the world of green software with @gsfcommunity at #CarbonHack24! 🌍 We’re using the Impact Framework to measure software across components and environments to reduce the environmental impacts of software. Want to join me? 👉🏽 [grnsft.org/hack](http://grnsft.org/hack)
+
+Twitter/X:
+
+> 🌐 I’m excited to be part of #CarbonHack24 and work on Impact Framework! 🚀 Join me in making software measurement more usable for a sustainable future. Join me 👉🏽 [grnsft.org/hack](http://grnsft.org/hack)
+
+[Selection of social cards](https://github.com/Green-Software-Foundation/hack/tree/main/assets/social-cards) that you can share on Social Media.
 
 ## Share your ideas
 
