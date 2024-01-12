@@ -2,6 +2,8 @@
 
 <img src="http://i.countdownmail.com/31m3av.gif" border="0" alt="countdownmail.com"/>
 
+Here you will find all the information about the GSF Carbon Hack 2024.
+
 ## Important Dates
 
 - Project **registration opens** on 22 January 2024
