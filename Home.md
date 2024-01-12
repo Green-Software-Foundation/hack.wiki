@@ -1,6 +1,13 @@
 ![image](https://github.com/Green-Software-Foundation/hack/assets/20337337/f7a0f478-e5ad-4d5c-bb5d-395426e2a42a)
 
-Here you will find all the information about the GSF Carbon Hack 2024.
+This wiki contains all the key information about Carbon Hack 2024, including:
+
+* [How to participate](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide)
+* [Prizes](https://github.com/Green-Software-Foundation/hack/wiki/Prizes)
+* [Rules](https://github.com/Green-Software-Foundation/hack/wiki/Rules)
+* [Frequently Asked Questions](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions)
+
+Further pages can be found in the sidebar.
 
 ## Important Dates
 
