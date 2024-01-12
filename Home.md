@@ -2,6 +2,7 @@
 
 This wiki contains all the key information about Carbon Hack 2024, including:
 
+* [Hackathon projects](https://github.com/Green-Software-Foundation/hack/wiki/Project-Teams)
 * [How to participate](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide)
 * [Prizes](https://github.com/Green-Software-Foundation/hack/wiki/Prizes)
 * [Rules](https://github.com/Green-Software-Foundation/hack/wiki/Rules)
