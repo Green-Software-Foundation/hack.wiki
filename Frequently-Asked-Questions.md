@@ -57,6 +57,12 @@ We expect all submitted projects to be Open Source, with any assets published an
 
 Full rules will be published in January 2024 and will be found at https://github.com/Green-Software-Foundation/hack/wiki/Rules. 
 
+## Is there a Slack channel or Discord server for the Hackathon? 
+
+No, because all interactions are designed to be on GitHub. [Use Discussions](https://github.com/Green-Software-Foundation/hack/discussions) to connect with other participants, ask questions, and find team members. 
+
+If you are looking to join a project or contribute to an existing project idea submitted, we recommend commenting within an idea issue.
+
 ---
 
 # Impact Framework
