@@ -22,6 +22,10 @@ This document is intended as a guide for hack participants. There may be further
 
 ## Hackathon Prep Sessions
 
+Join us every Monday, 2:30 PM GMT for our regular livestream which explains how the Impact Framework works and shares hack project ideas.
+
+https://grnsft.org/hack/live/landing-page
+
 ## I've got an idea, is it any good?
 
 We will soon be updating this section with specific guidance per category. In the time being, consider the below:
