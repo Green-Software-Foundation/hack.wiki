@@ -2,6 +2,56 @@
 > **THIS PAGE IS VERY MUCH A WORK IN PROGRESS**
 ---
 
+
+ASIMS NOTES
+
+- Point to the main dates page so we don't replicate in multiple places.
+
+
+I am looking to lead a hackathon project.
+
+
+- 1. Submit your project proposal as an issue.
+- 2. Fine-tune your idea, ask questions, and get feedback from the community and IF team.
+- 3. Recruit teammates (if you need!)
+- 4. When you are ready then register your project using the form 
+  - Congratulations you are officially a hackathon project.
+  - We will add you to the database and email you privately so you have a channel of communication and we can answer any questions.
+- 5. Start hacking on the 8th March
+- 6. Finish hacking and submit your solution using this form (tbd)
+
+I am looking to join a hackathon project
+
+- 1. Search project issues for ones that are recruiting (link)
+- 2. Comment on the issue, offer your services, speak to the project lead.
+- 3. To be a teammate on a project, the project lead needs to add your GitHub handle to the issue.
+- 4. When the project is ready, submit the registration form so we can associate you with the project.
+- Same as above!
+
+
+### I've got an idea, is it any good?
+
+The IF team will weigh in on your project proposal in github, offer adivce, help steer you in the direction of a project that has a good chance of winning.
+
+You can also take a look at the ideas in the discussions forum, these have been seeded by the IF team and members of the community and vetted by the IF team.
+
+### 💚 What happens after I register, how will you help me?
+
+We will add everyone in the team to an email thread with the IF core leads, so if you have any questions you can fire away and get mentoring directly from the team.
+
+# How can I get help with my project?
+
+- After registering, ask for help on your private email thread we've set up with your team and the IF team.
+- Ask in the discussion forum, ask-anything channel.
+- Join the regular monday Q&A sessions.
+
+
+
+
+-------
+
+
+
 Welcome to Carbon Hack 2024, it's great that you're interested in taking part. 
 
 This document is intended as a guide for hack participants. There may be further questions covered in the [[Frequently Asked Questions]].
