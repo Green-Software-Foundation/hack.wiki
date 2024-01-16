@@ -76,3 +76,7 @@ IF allows you to calculate the environmental impacts, such as carbon, of your so
 The project is entirely open source and composability is a core design principle - we want you to be able to create your own models and plug them in to our framework, or pick from a broad universe of open source models created by others.
 
 To work with IF, you will also need to install the Impact CLI and have access to the Impact Framework repository.
+
+## How much time does it take to create a manifest/YAML file?
+
+The absolute simplest single model case might take 10 mins for someone with some prior exposure to the syntax. For a new user perhaps longer to get the structure and syntax sorted. We have users with >450,000 line manifest files that probably took weeks to organize.
