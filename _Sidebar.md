@@ -1,6 +1,5 @@
 ### Get Involved
 
-* [[Project-Teams]]
 * [[Participant-Guide]]
 
 ### About the Hack
