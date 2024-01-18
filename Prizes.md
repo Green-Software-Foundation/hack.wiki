@@ -18,6 +18,8 @@ We are also keen to broaden the opportunities for those who are studying so have
 
 # Prizes
 
+Each prize will be judged against the following 3 criteria:
+
 ## 💧 Beyond Carbon
 
 Any submission that demonstrates the application of IF beyond carbon. For example, into one of the [ecological ceilings](https://guides.co/g/doughnut-economy/170288).
