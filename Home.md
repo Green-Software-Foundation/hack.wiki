@@ -13,6 +13,8 @@ This wiki contains all the key information about Carbon Hack 2024.
 
 * [Frequently Asked Questions](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions)
 * [Prizes & Judging](https://github.com/Green-Software-Foundation/hack/wiki/Prizes)
+  * [Prizes](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#prizes)
+  * [Judging Criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#judging-criteria) 
 * [[Sponsoring]]
 * [Supporting the Hack](https://github.com/Green-Software-Foundation/hack/wiki/Supporting-the-Hack)
 
