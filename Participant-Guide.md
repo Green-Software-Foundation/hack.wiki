@@ -59,6 +59,8 @@ When you are ready to officially register your project, you simply need to:
 
 After you registration we’ll add you to the database and email you privately so you have a dedicated channel of communication and direct access to the Impact Framework team.
 
+Please ask all your team mates to [register on the Carbon Hack website too](http://google.com/).
+
 ## Hack!
 
 Build your solution and prepare to submit it for judging before the hackathon finishes.
