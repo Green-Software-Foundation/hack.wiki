@@ -22,7 +22,7 @@ Each prize will be judged against the following criteria:
 
 ## 💧 Beyond Carbon
 
-Any submission that demonstrates the application of Impact Framework beyond carbon. For example, into one of the [ecological ceilings](https://guides.co/g/doughnut-economy/170288).
+Any submission that demonstrates the application of IF beyond carbon. For example, into one of the [ecological ceilings](https://guides.co/g/doughnut-economy/170288):
 
 - Climate change
 - Ocean acidification
@@ -85,35 +85,35 @@ Any submission that demonstrates the application of Impact Framework beyond carb
 - Each prize will have 3 criteria to judge the prizes by, and each criterion will be scored 1-5, 5 being the best score.
 - So there is a max of 15 points each judge can give each project for each prize.
 - There is a pre-judging phase and a final judging phase. 
-- Pre-judging is with a select group of GSF members to filter out the list of submissions to a Top X which is sent to the final judges.
+- Pre-judging is with a select group of Green Software Foundation (GSF) members to filter out the list of submissions to a Top X which is sent to the final judges.
 - Final judges are selected from the sponsors of the hackathon.
 
 ## Pre-judging 
 - Depending on the number of submissions, there will be a pre-judging session to cut down the options so the final judges will need to judge fewer options.
-- Pre-judges will come from a selection of core trustworthy members of the GSF, including the chairs/projects-leads from other projects and key members of the impact framework team and staff. The ED ultimately decides who is included in the pre-judging list.
+- Pre-judges will come from a selection of core trustworthy members of the GSF, including the chairs/projects-leads from other projects and key members of the impact framework team and staff. The GSF Executive Director ultimately decides who is included in the pre-judging list.
 - Pre-judges judge based on the same criteria as below.
 - In the pre-judging phase the IF core team will also judge the solutions according to the core criteria listed below, only the core team can judge the project for documentation and code quality.
 
 ## Final Judging
 - Once the list of submissions has been cleaned to a Top X it goes to the final judges.
 - They will judge the same way as is done by the pre-judging, based on the criteria for the prizes.
-- Depending on the number of submissions we may suggest the final judges to judge the main criteria for each prize indicated with 👩🏽‍⚖️ but that is a TBD feature.
+- Depending on the number of submissions we may suggest the final judges to judge the main criteria for each prize indicated with 👩🏽‍⚖️ but this is still to be confirmed.
 
 ## Core criteria
-These criteria the IF core team will judge for each code contribution (model or framework)
+These criteria the IF core team will judge for each code contribution (model or framework):
 
 **Documentation and Transparency**
-Is the project well-documented, and does it provide transparency in its methodologies? Think of it like reading a manual for a gadget—clear instructions and openness about how it operates.
+* Is the project well-documented, and does it provide transparency in its methodologies? Think of it like reading a manual for a gadget—clear instructions and openness about how it operates.
 
 **Code Quality**
-Evaluate the overall code quality. A well-documented and cleanly written codebase contributes to the project's maintainability and long-term success.
+* Evaluate the overall code quality. A well-documented and cleanly written codebase contributes to the project's maintainability and long-term success.
 
 ## Project submissions
 - When contestants submit their solution, they will first need to decide the prize they are going for.
 - Each prize category has different criteria, their submission should contain entries for each of the criteria.
 - The submission from the hacking team may contain more, but as a minimum it will contain:
-  - Overall Pitch: A short summary of the overall project, written, and a short video if possible (2 mins)
-  - Prize Pitch: A paragraph to support each criterion of the prize they are going for.
+  - **Overall Pitch**: A short summary of the overall project, written, and a short video if possible (2 mins)
+  - **Prize Pitch**: A paragraph to support each criterion of the prize they are going for.
 - The judges will use this information and whatever else they think is useful to judge their score.
 
 ## Accessory Prizes
