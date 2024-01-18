@@ -1,5 +1,8 @@
 Welcome to Carbon Hack 2024, it's great that you're interested in taking part.
 
+* [I want to lead a hackathon project](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide#i-want-to-lead-a-hackathon-project)
+* [I want to join a hackathon project](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide#i-want-to-join-a-hackathon-project)
+
 ---
 
 # I want to lead a hackathon project
