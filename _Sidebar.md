@@ -10,5 +10,5 @@
 
 ### T&Cs
 
-* [[Rules]]
+* [Rules and Terms](https://github.com/Green-Software-Foundation/hack/wiki/Rules-and-Terms)
 * [Code of Conduct](https://github.com/Green-Software-Foundation/hack/wiki/Code-of-Conduct)
