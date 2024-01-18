@@ -1,3 +1,8 @@
+* https://github.com/Green-Software-Foundation/hack/wiki/Rules#the-carbon-hack-challenge
+* https://github.com/Green-Software-Foundation/hack/wiki/Rules#rules-for-participants
+* https://github.com/Green-Software-Foundation/hack/wiki/Rules#hack-terms--conditions
+* https://github.com/Green-Software-Foundation/hack/wiki/Rules#under-18s-terms--conditions
+
 ## The Carbon Hack Challenge
 
 * Organised by the Green Software Foundation, a non-profit registered with the Linux Foundation under nonprofit number - EIN: 46-0503801.
