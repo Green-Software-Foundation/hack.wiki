@@ -18,7 +18,7 @@ We are also keen to broaden the opportunities for those who are studying so have
 
 # Prizes
 
-Each prize will be judged against the following 3 criteria:
+Each prize will be judged against the following criteria:
 
 ## 💧 Beyond Carbon
 
