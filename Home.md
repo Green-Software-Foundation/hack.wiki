@@ -23,7 +23,7 @@ This wiki contains all the key information about Carbon Hack 2024.
 * [Rules and Terms](https://github.com/Green-Software-Foundation/hack/wiki/Rules-and-Terms)
 * [Code of Conduct](https://github.com/Green-Software-Foundation/hack/wiki/Code-of-Conduct)
 
-## Calendar
+## 📅 Calendar
 
 | Date | Event|
 |---|---|
@@ -46,7 +46,7 @@ This wiki contains all the key information about Carbon Hack 2024.
 | April 12 | Judges deliberate and cast their vote |
 | **April 18** | **Closing event and awards ceremony** |
 
-# Live Streams
+## 📺 Live Streams
 
 1. [Announcement Event ⚡️ Carbon Hack 24 is coming!](https://www.youtube.com/watch?v=Ye0_g-50ujg)
 2. [Carbon Hack Preparation / Q&A Session](https://www.youtube.com/watch?v=CnKnEncrmts)
