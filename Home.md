@@ -45,3 +45,9 @@ This wiki contains all the key information about Carbon Hack 2024.
 | April 9 | Shortlisting submissions |
 | April 12 | Judges deliberate and cast their vote |
 | **April 18** | **Closing event and awards ceremony** |
+
+# Live Streams
+
+1. [Announcement Event ⚡️ Carbon Hack 24 is coming!](https://www.youtube.com/watch?v=Ye0_g-50ujg)
+2. [Carbon Hack Preparation / Q&A Session](https://www.youtube.com/watch?v=CnKnEncrmts)
+3. [Green Software Measurement Month: Livestream 2](https://www.youtube.com/watch?v=uKQSynnKD7c)
