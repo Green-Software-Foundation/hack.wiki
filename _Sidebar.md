@@ -3,12 +3,12 @@
 * [[Participant-Guide]]
 
 ### About the Hack
-* [[Prizes]]
-* [[Frequently-Asked-Questions]]
+* [Prizes & Judging](https://github.com/Green-Software-Foundation/hack/wiki/Prizes)
 * [[Sponsoring]]
-* [[Supporting-the-Hack]]
+* [Supporting the Hack](https://github.com/Green-Software-Foundation/hack/wiki/Supporting-the-Hack)
+* [Frequently Asked Questions](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions)
 
 ### T&Cs
 
 * [[Rules]]
-* [[Code-of-Conduct]]
+* [Code of Conduct](https://github.com/Green-Software-Foundation/hack/wiki/Code-of-Conduct)
