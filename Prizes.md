@@ -1,6 +1,7 @@
 After the hackathon ends on 8th April 2024, our judges will work to award **cash prizes across key areas**:
 
-### 💧 Beyond Carbon:** Any submission that demonstrates the application of Impact Framework beyond carbon. (e.g. water, waste, air quality).
+### 💧 Beyond Carbon
+Any submission that demonstrates the application of Impact Framework beyond carbon. (e.g. water, waste, air quality).
 
 ### 📦 Best Plugin
 A model plugin that best supports and enhances the Impact Framework model plugin ecosystem.
