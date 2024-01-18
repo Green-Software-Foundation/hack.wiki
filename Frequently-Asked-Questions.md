@@ -1,9 +1,5 @@
 #### ❓ _Do you have a question that isn't covered here? Raise it in [**Discussions**](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything)_ ❓
 
-* [Carbon Hack 2024](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#carbon-hack-2024)
-* [Participation](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#participation)
-* [Impact Framework](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#impact-framework)
-
 ---
 
 # Carbon Hack 2024
@@ -38,24 +34,18 @@ Our vision is to unleash the creative potential of developers who care about the
 
 # Participation
 
-## How can I participate in Carbon Hack 2024? 
+## Where can I find information on How to Participate? 
+ 
+Read our [Participation Guide](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide) 
 
-To participate in Carbon Hack 2024, you first need to join the newsletter on the [Carbon Hack website](https://hack.greensoftware.foundation/). You can then gather a team of up to 5 people and figure out what you will build. You can also use the matchmaking process to find new teammates. 
 
-## Can individuals take part in Carbon Hack?
+## Where can I find information on Rules and Terms & Conditions?
 
-Absolutely! We recommend that folks work as part of teams which allows a range of different talents to be brought to the project, but there is no restriction on individual participation and indeed, individuals have previously won prizes in Carbon Hack. 
+Read our [Rules and Terms & Conditions](https://github.com/Green-Software-Foundation/hack/wiki/Rules)  
 
-## Does my projects need to be Open Source? What licence should they use?
+## Can an individual participate in more than one hack team? 
 
-We expect all submitted projects to be Open Source, with any assets published and made available to the public, enabling anyone to copy, modify and redistribute the solution.
-
-* Software projects should use the [The MIT License](https://opensource.org/license/mit/)
-* Content or document projects should use [Creative Commons Attribution 4.0 International Public License](https://creativecommons.org/licenses/by/4.0/)
-
-## What are the rules and guidelines for Carbon Hack 2024?
-
-Full rules will be published in January 2024 and will be found at https://github.com/Green-Software-Foundation/hack/wiki/Rules. 
+No, you must participate and register in only one hack team each (as a participant or as the lead).
 
 ## Is there a Slack channel or Discord server for the Hackathon? 
 
