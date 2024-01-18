@@ -2,13 +2,13 @@
 
 This wiki contains all the key information about Carbon Hack 2024.
 
-## Get Involved
+## 🚀 Get Involved
 
 * [Participant Guide](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide)
   * [Lead a hackathon project](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide#i-want-to-lead-a-hackathon-project)
   * [Join a hackathon project](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide#i-want-to-join-a-hackathon-project)
 
-## About the Hack
+## ℹ️ About the Hack
 
 * [Frequently Asked Questions](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions)
 * [Prizes & Judging](https://github.com/Green-Software-Foundation/hack/wiki/Prizes)
@@ -46,7 +46,7 @@ This wiki contains all the key information about Carbon Hack 2024.
 2. [Carbon Hack Preparation / Q&A Session](https://www.youtube.com/watch?v=CnKnEncrmts)
 3. [Green Software Measurement Month: Livestream 2](https://www.youtube.com/watch?v=uKQSynnKD7c)
 
-## Terms & Conditions
+## 📃 Terms & Conditions
 
 * [Rules and Terms](https://github.com/Green-Software-Foundation/hack/wiki/Rules-and-Terms)
 * [Code of Conduct](https://github.com/Green-Software-Foundation/hack/wiki/Code-of-Conduct)
