@@ -1,6 +1,23 @@
 ![image](https://github.com/Green-Software-Foundation/hack/assets/20337337/f7a0f478-e5ad-4d5c-bb5d-395426e2a42a)
 
-This wiki contains all the key information about Carbon Hack 2024, use the sidebar to find what you need.
+This wiki contains all the key information about Carbon Hack 2024.
+
+## Get Involved
+
+* [Participant Guide](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide)
+
+## About the Hack
+
+* [Frequently Asked Questions](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions)
+* [Prizes & Judging](https://github.com/Green-Software-Foundation/hack/wiki/Prizes)
+* [[Sponsoring]]
+* [Supporting the Hack](https://github.com/Green-Software-Foundation/hack/wiki/Supporting-the-Hack)
+
+## T&Cs
+
+* [Rules and Terms](https://github.com/Green-Software-Foundation/hack/wiki/Rules-and-Terms)
+* [Code of Conduct](https://github.com/Green-Software-Foundation/hack/wiki/Code-of-Conduct)
+
 
 ## Hackathon Calendar
 
