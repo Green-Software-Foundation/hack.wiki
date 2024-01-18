@@ -37,10 +37,10 @@ Any submission that demonstrates the application of IF beyond carbon. For exampl
 - What things need to happen for that impact to occur? *(chance of reaching the potential)*
 
 **Educational Value**
-Does the project help people understand more about emissions and planetary boundaries? Imagine it as a good teacher—making complex topics easy to grasp and sparking interest in learning more.
+* Does the project help people understand more about emissions and planetary boundaries? Imagine it as a good teacher—making complex topics easy to grasp and sparking interest in learning more.
 
 **Synthesizing**
-How well does the model integrate and combine information from existing research? Are any coefficients, methodologies, or techniques backed up with good citations?  How can we trust the outputs of this model are correct?
+* How well does the model integrate and combine information from existing research? Are any coefficients, methodologies, or techniques backed up with good citations?  How can we trust the outputs of this model are correct?
 
 ## 📦 Best Plugin
 
@@ -49,10 +49,10 @@ How well does the model integrate and combine information from existing research
 - What things need to happen for that impact to occur? *(chance of reaching the potential)*
 
 **Opportunity**
-How well does it open the door to IF being used to measure different software ecosystems and environments, e.g., different clouds, services, and platforms?
+* How well does it open the door to IF being used to measure different software ecosystems and environments, e.g., different clouds, services, and platforms?
 
 **Modular**
-How well does it adhere to the Unix philosophy / micro-model arch? Does it play well with other model plugins in the pipelines? Does it do one thing and do it well? 
+* How well does it adhere to the Unix philosophy / micro-model arch? Does it play well with other model plugins in the pipelines? Does it do one thing and do it well? 
 
 ## 📝 Best Content
 
@@ -61,21 +61,21 @@ How well does it adhere to the Unix philosophy / micro-model arch? Does it play 
 - What things need to happen for that impact to occur? *(chance of reaching the potential)*
 
 **Clarity**
-Evaluate how well the technical content communicates complex concepts. Assess if the tutorials and videos are clear, concise, and accessible to a diverse audience, including those with varying levels of expertise.
+* Evaluate how well the technical content communicates complex concepts. Assess if the tutorials and videos are clear, concise, and accessible to a diverse audience, including those with varying levels of expertise.
 
 **Problem-Solving** 
-Effective tutorials address common issues or challenges that users may encounter. They provide troubleshooting tips and solutions, fostering a problem-solving mindset among learners.
+* Effective tutorials address common issues or challenges that users may encounter. They provide troubleshooting tips and solutions, fostering a problem-solving mindset among learners.
 
 ## ✨ Best Contribution to the Framework
 
 **Innovation and Creativity** 👩🏽‍⚖️
-Judge the innovative approaches and creative solutions introduced during the hackathon. Look for contributions that bring new ideas, improvements, or novel features to the open-source project.
+* Judge the innovative approaches and creative solutions introduced during the hackathon. Look for contributions that bring new ideas, improvements, or novel features to the open-source project.
 
 **Contribution Impact**
-Evaluate the impact and significance of contributions made during the hackathon on the specific open-source project. Consider factors such as the enhancement of features, bug fixes, and overall project advancement.
+* Evaluate the impact and significance of contributions made during the hackathon on the specific open-source project. Consider factors such as the enhancement of features, bug fixes, and overall project advancement.
 
 **Roadmap Alignment**
-Consider how well the hackathon contributions align with the long-term goals and roadmap of the open-source project. Assess whether the proposed changes are sustainable and fit into the project's vision for future development.
+* Consider how well the hackathon contributions align with the long-term goals and roadmap of the open-source project. Assess whether the proposed changes are sustainable and fit into the project's vision for future development.
 
 # Judging Criteria
 
