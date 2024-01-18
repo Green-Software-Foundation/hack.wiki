@@ -28,18 +28,8 @@ We do not tolerate harassment of hackathon participants in any form. Sexual lang
 * social media
 * any other online media
 
-Hackathon participants violating these rules may be sanctioned or expelled from the hackathon at the discretion of the hackathon organisers.
+Hackathon participants violating this code of conduct may be sanctioned or expelled from the hackathon at the discretion of the hackathon organisers.
 
-## No plagiarism or re-using of past work
-
-We encourage you to submit projects only prepared in the duration of the hackathon.
-However, if you decide to submit projects consisting of re-used code, or re-submit a project that you have already submitted previously to any other hackathon, you are to disclose such previous use and its extent with the submission.
-
-If upon inspection, it is found that the project has re-used code that was not disclosed with the submission, the organizer may ask the participant to point out similarities and differences between the old and new work, and/or disqualify the submission from winning awards automatically.
-
-## Intellectual Property
-
-You will own any developments made by you, and all rights, titles and interests in those developments, including the intellectual property rights therein, shall belong to you. 
 
 ## No harrasment
 
@@ -59,7 +49,7 @@ We expect participants to follow these rules through-out the hackathon and at al
 
 ## Reporting
 
-If you notice any violation of this Code of Conduct or find otherwise suspicious behavior or have any concerns, please contact a member of the GSF hackathon team immediately.
+If you notice any violation of this Code of Conduct or find otherwise suspicious behaviour or have any concerns, please contact a member of the GSF hackathon team immediately.
 
 ### Attribution
 
