@@ -3,10 +3,11 @@
 * [Participant Guide](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide)
 
 ### About the Hack
+
+* [Frequently Asked Questions](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions)
 * [Prizes & Judging](https://github.com/Green-Software-Foundation/hack/wiki/Prizes)
 * [[Sponsoring]]
 * [Supporting the Hack](https://github.com/Green-Software-Foundation/hack/wiki/Supporting-the-Hack)
-* [Frequently Asked Questions](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions)
 
 ### T&Cs
 
