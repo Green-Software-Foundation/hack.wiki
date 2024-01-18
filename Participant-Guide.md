@@ -103,11 +103,11 @@ If you haven’t already, [sign up to the Carbon Hack newsletter](https://hack.g
 
 There are 2 ways to find teams to join:
 
-1. Use the [Match Matching forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/matchmaking) to see what options are available or create your own post
+1. Use the [MatchMatching forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/matchmaking) to see what options are available or create your own post
 2. Look out for registered [projects that are recruiting team members](https://github.com/Green-Software-Foundation/hack/issues?q=is%3Aopen+is%3Aissue+label%3Arecruiting)
 
 To be a teammate on a project, the project lead needs to add your GitHub handle to the issue.
 
 ## Register
 
-Once you have found a team, r[egister on the Carbon Hack website](http://google.com/) so we can associate you with the project.
+Once you have found a team, [register on the Carbon Hack website](http://google.com/) so we can associate you with the project.
