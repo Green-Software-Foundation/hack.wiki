@@ -28,7 +28,7 @@ We do not tolerate harassment of hackathon participants in any form. Sexual lang
 * social media
 * any other online media
 
-Hackathon participants violating this code of conduct may be sanctioned or expelled from the hackathon at the discretion of the hackathon organisers.
+Hackathon participants violating this Code of Conduct may be sanctioned or expelled from the hackathon at the discretion of the hackathon organisers.
 
 
 ## No harrasment
