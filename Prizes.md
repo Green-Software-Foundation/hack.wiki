@@ -20,7 +20,7 @@ We are also keen to broaden the opportunities for those who are studying so have
 
 ## 💧 Beyond Carbon
 
-Any submission that demonstrates the application of IF beyond carbon. For example, into one of the ecological ceilings (https://guides.co/g/doughnut-economy/170288)
+Any submission that demonstrates the application of IF beyond carbon. For example, into one of the [ecological ceilings].(https://guides.co/g/doughnut-economy/170288)
 - Climate change
 - Ocean acidification
 - Chemical pollution
@@ -65,7 +65,7 @@ Evaluate how well the technical content communicates complex concepts. Assess if
 **Problem-Solving** 
 Effective tutorials address common issues or challenges that users may encounter. They provide troubleshooting tips and solutions, fostering a problem-solving mindset among learners.
 
-## ✨ Best contribution to the framework itself
+## ✨ Best Contribution to the Framework
 
 **Innovation and Creativity** 👩🏽‍⚖️
 Judge the innovative approaches and creative solutions introduced during the hackathon. Look for contributions that bring new ideas, improvements, or novel features to the open-source project.
