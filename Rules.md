@@ -1,7 +1,7 @@
-* https://github.com/Green-Software-Foundation/hack/wiki/Rules#the-carbon-hack-challenge
-* https://github.com/Green-Software-Foundation/hack/wiki/Rules#rules-for-participants
-* https://github.com/Green-Software-Foundation/hack/wiki/Rules#hack-terms--conditions
-* https://github.com/Green-Software-Foundation/hack/wiki/Rules#under-18s-terms--conditions
+* [The Carbon Hack Challenge](https://github.com/Green-Software-Foundation/hack/wiki/Rules#the-carbon-hack-challenge)
+* [Rules for Participants](https://github.com/Green-Software-Foundation/hack/wiki/Rules#rules-for-participants)
+* [Hack Terms & Conditions](https://github.com/Green-Software-Foundation/hack/wiki/Rules#hack-terms--conditions)
+* [Under 18s Terms & Conditions](https://github.com/Green-Software-Foundation/hack/wiki/Rules#under-18s-terms--conditions)
 
 ## The Carbon Hack Challenge
 
