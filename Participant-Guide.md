@@ -1,5 +1,7 @@
 Welcome to Carbon Hack 2024, it's great that you're interested in taking part.
 
+---
+
 # I want to lead a hackathon project
 
 To lead a Carbon Hack 24 follow these simple steps:
@@ -83,3 +85,24 @@ There are [four prize categories ](https://github.com/Green-Software-Foundation/
 Still not sure? Ask questions in your project issue and the hackathon team will do they best to guide you.
 
 **The deadline for submissions is 7 April, 2024 at 23:59.**
+
+---
+
+# I want to join a hackathon project
+
+## Sign-up
+
+If you haven’t already, [sign up to the Carbon Hack newsletter](https://hack.greensoftware.foundation/#sign-up) and stay up to date with all the latest hackathon news.
+
+## Search
+
+There are 2 ways to find teams to join:
+
+1. Use the [Match Matching forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/matchmaking) to see what options are available or create your own post
+2. Look out for registered [projects that are recruiting team members](https://github.com/Green-Software-Foundation/hack/issues?q=is%3Aopen+is%3Aissue+label%3Arecruiting)
+
+To be a teammate on a project, the project lead needs to add your GitHub handle to the issue.
+
+## Register
+
+Once you have found a team, r[egister on the Carbon Hack website](http://google.com/) so we can associate you with the project.
