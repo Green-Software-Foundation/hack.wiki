@@ -41,7 +41,7 @@ Read our [Participation Guide](https://github.com/Green-Software-Foundation/hack
 
 ## Where can I find information on Rules and Terms & Conditions?
 
-Read our [Rules and Terms & Conditions](https://github.com/Green-Software-Foundation/hack/wiki/Rules)  
+Read our [Rules and Terms & Conditions](https://github.com/Green-Software-Foundation/hack/wiki/Rules-and-Terms)  
 
 ## Can an individual participate in more than one hack team? 
 
