@@ -22,7 +22,7 @@ Each prize will be judged against the following criteria:
 
 ## 💧 Beyond Carbon
 
-Any submission that demonstrates the application of IF beyond carbon. For example, into one of the [ecological ceilings](https://guides.co/g/doughnut-economy/170288).
+Any submission that demonstrates the application of Impact Framework beyond carbon. For example, into one of the [ecological ceilings](https://guides.co/g/doughnut-economy/170288).
 
 - Climate change
 - Ocean acidification
