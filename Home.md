@@ -1,5 +1,8 @@
 ![image](https://github.com/Green-Software-Foundation/hack/assets/20337337/f7a0f478-e5ad-4d5c-bb5d-395426e2a42a)
 
+![Carbon Hack 2024 timeline drawio](https://github.com/Green-Software-Foundation/hack/assets/11027021/6db95880-18c5-437c-b655-dbfa2b21b5d9)
+
+
 This wiki contains all the key information about Carbon Hack 2024, including:
 
 * [View registered hackathon projects](https://github.com/Green-Software-Foundation/hack/issues)
