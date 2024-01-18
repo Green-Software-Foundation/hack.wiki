@@ -1,6 +1,6 @@
 ### Get Involved
 
-* [[Participant-Guide]]
+* [Participant Guide](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide)
 
 ### About the Hack
 * [Prizes & Judging](https://github.com/Green-Software-Foundation/hack/wiki/Prizes)
