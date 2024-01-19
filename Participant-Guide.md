@@ -11,8 +11,8 @@ To lead a Carbon Hack 24 follow these simple steps:
 
 1. [Sign-up to the newsletter](https://hack.greensoftware.foundation/#sign-up)
 2. [Develop your idea](https://github.com/Green-Software-Foundation/hack/discussions/categories/pitch-an-idea)
-3. [Raise](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) & [Register](http://google.com) your project
-4. [Submit your solution](http://google.com) for judging
+3. [Raise](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) & [Register](https://hack.greensoftware.foundation/register) your project
+4. [Submit your solution](https://hack.greensoftware.foundation/submit) for judging
 
 As a project lead there are a few **important dates** that you need to be aware of:
 
@@ -56,13 +56,13 @@ Also look out for registered [projects that are recruiting team members](https:/
 When you are ready to officially register your project, you simply need to:
 
 1. [Raise a GitHub Issue](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) with some basic details of your project.
-2. [Register your project team on the Carbon Hack website](http://google.com/)  - you need to do this so we can communicate with you directly. 
+2. [Register your project team on the Carbon Hack website](https://hack.greensoftware.foundation/register)  - you need to do this so we can communicate with you directly. 
 
 **Congratulations, you are officially a hackathon project!**
 
 After you registration we’ll add you to the database and email you privately so you have a dedicated channel of communication and direct access to the Impact Framework team.
 
-Please ask all your team mates to [register on the Carbon Hack website too](http://google.com/).
+Please ask all your team mates to [register on the Carbon Hack website too](https://hack.greensoftware.foundation/register).
 
 ## Hack!
 
@@ -110,4 +110,4 @@ To be a teammate on a project, the project lead needs to add your GitHub handle 
 
 ## Register
 
-Once you have found a team, [register on the Carbon Hack website](http://google.com/) so we can associate you with the project.
+Once you have found a team, [register on the Carbon Hack website](https://hack.greensoftware.foundation/register) so we can associate you with the project.
