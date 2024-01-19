@@ -9,10 +9,10 @@ Welcome to Carbon Hack 2024, it's great that you're interested in taking part.
 
 To lead a Carbon Hack 24 follow these simple steps:
 
-1. [Sign-up to the newsletter](https://hack.greensoftware.foundation/#sign-up)
-2. [Develop your idea](https://github.com/Green-Software-Foundation/hack/discussions/categories/pitch-an-idea)
-3. [Raise](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) & [Register](https://hack.greensoftware.foundation/register) your project
-4. [Submit your solution](https://hack.greensoftware.foundation/submit) for judging
+1. [Sign-up](https://hack.greensoftware.foundation/#sign-up), this adds you to the main newsletter which is how we keep you informed of important announcements.
+3. [Propose a project](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) on GitHub, ask questions to evolve your project idea and perhaps recruit a team.
+4. When ready [register your project](https://hack.greensoftware.foundation/register) to officially take part.
+4. When complete [submit your solution](https://hack.greensoftware.foundation/submit) for judging.
 
 As a project lead there are a few **important dates** that you need to be aware of:
 
