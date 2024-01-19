@@ -49,7 +49,7 @@ No, you must participate and register in only one hack team each (as a participa
 
 ## Does everyone in a Hack team need to register or only the Project Lead?
 
-Every Hack entrants needs to register into our Hackathon via our [registration form](https://hack.greensoftware.foundation/register), by 23.59 GMT 7th April.
+Every Hack entrants needs to register into our Hackathon via our [registration form](https://hack.greensoftware.foundation/register), by 23:59 UTC 7th April.
 
 ## Is there a Slack channel or Discord server for the Hackathon? 
 
