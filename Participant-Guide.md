@@ -18,7 +18,7 @@ As a project lead there are a few **important dates** that you need to be aware 
 
 * **Hacking starts** on 18 March 2024
 * **Hacking finishes** on 8 April 2024
-* All projects for judging must be **submitted by 7 April 2024, 23:59 GMT**
+* All projects for judging must be **submitted by 7 April 2024, 23:59 UTC**
 * **Awards ceremony** will be held on 18 April
 
 ## Sign-up
@@ -41,7 +41,7 @@ We believe a good idea should consider the following criteria:
 * **Scalability**: How scalable is your idea in terms of potential impact and applicability to different contexts, industries and domains?
 * **Replicability**: How replicable is your idea in terms of sharing best practices and learnings with other software practitioners and stakeholders?
 
-**Not sure what to build?** [Join Hackathon Prep sessions](https://grnsft.org/hack/live/landing-page) every Monday, 14:30 GMT for our regular livestream which explains how the Impact Framework works and shares hack project ideas.
+**Not sure what to build?** [Join Hackathon Prep sessions](https://grnsft.org/hack/live/landing-page) every Monday, 14:30 UTC for our regular livestream which explains how the Impact Framework works and shares hack project ideas.
 
 There are also [project suggestions from the Impact Framework team](https://github.com/Green-Software-Foundation/hack/discussions/categories/impact-framework-project-ideas) in the repository which have already been vetted so if you base your project on one of those you know you are in a good position to win the hackathon.
 
