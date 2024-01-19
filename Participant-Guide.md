@@ -7,22 +7,33 @@ Welcome to Carbon Hack 2024, it's great that you're interested in taking part.
 
 # I want to lead a hackathon project
 
-To lead a Carbon Hack 24 follow these simple steps:
+To lead a Carbon Hack 24, follow these simple steps:
 
-1. [Sign-up](https://hack.greensoftware.foundation/#sign-up), this adds you to the main newsletter which is how we keep you informed of important announcements.
-2. Get inspired 
+1. [Sign-up](https://hack.greensoftware.foundation/#sign-up): this adds you to the main newsletter, which is how we keep you informed of important announcements.
+2. Get inspired 💡
 3. [Propose a project](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) on GitHub, ask questions to evolve your project idea and perhaps recruit a team.
-4. Build a team (optional). If you already have a team or are planning to work solo, you can skip this - otherwise we have mechanisms for you to recruit team members.
+4. Build a team (optional). If you already have a team or are planning to work solo, you can skip this - otherwise, we have mechanisms for you to recruit team members.
 5. When ready [register your project](https://hack.greensoftware.foundation/register) to officially take part.
 6. Hack!👩🏽‍💻
 7. When complete [submit your solution](https://hack.greensoftware.foundation/submit) for judging.
 
-As a project lead there are a few **important dates** that you need to be aware of:
+```mermaid
+flowchart LR
+    A(Sign-up) --> B(Get Inspired) 
+    B --> C(Propose a project)
+    C --> D(Build a team)
+    D --> E(Register)
+    E --> F(Hack!)
+    F --> G(Submit)
+```
 
-* **Hacking starts** on 18 March 2024
-* **Hacking finishes** on 8 April 2024
-* All projects for judging must be **submitted by 7 April 2024, 23:59 GMT**
-* **Awards ceremony** will be held on 18 April
+> [!IMPORTANT]
+> As a project lead, there are a few **important dates** that you need to be aware of:
+>
+> * **Hacking starts** on 18 March 2024
+> * **Hacking finishes** on 8 April 2024
+> * All projects for judging must be **submitted by 7 April 2024, 23:59 GMT**
+> * **Awards ceremony** will be held on 18 April
 
 ## Sign-up
 
@@ -30,47 +41,47 @@ If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://
 
 ## Get inspired
 
-If you already have a pretty good idea of what it is you want to build in the hackathon, jump to the next step. If you need some inspiration then head to the [ideas discussions forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/develop-an-idea).
+If you already have a good idea of what you want to build in the hackathon, jump to the next step. If you need some inspiration, then head to the [ideas discussions forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/develop-an-idea).
 
-This forum has some ideas that are seeded by the Impact Framework core team, judges, the broader GSF membership and members of the public.
+This forum has some ideas that are seeded by the Impact Framework core team, judges, the broader GSF membership, and members of the public.
 
 > [!NOTE] 
-> **Still not sure what to build?** [Join Hackathon Prep sessions](https://grnsft.org/hack/live/landing-page) every Monday, 14:30 GMT for our regular livestream which explains how the Impact Framework works and shares hack project ideas.
+> **Still not sure what to build?** [Join Hackathon Prep sessions](https://grnsft.org/hack/live/landing-page) every Monday, 14:30 GMT, for our regular live stream, which explains how the Impact Framework works, and shares hack project ideas.
 
 ## Propose a project
 
-Once you have an idea for a proejct you'd like to work on the next step is to submit a GitHub Issue using the 👉 [New Project Issue Template](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) with some basic details of your project.
+Once you have an idea for a project you'd like to work on, the next step is to submit a GitHub Issue using the 👉 [New Project Issue Template](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) with some basic details of your project.
 
 > [!NOTE]  
-> It doesn't need to be fully thought out, mentors from the Impact Framework project are watching over that repo and will comment offering guidance and advice. We all are so excited you are taking part and want you to create the best possible version of your project possible. If you have any questions for them - add them to your issue and they will respond!
+> It doesn't need to be fully thought out; mentors from the Impact Framework project are watching over that repo and will comment, offering guidance and advice. We all are so excited you are taking part and want you to create the best possible version of your project. If you have any questions for them - add them to your issue, and they will respond!
 
 ## Build a team (optional)
 
 If you are looking for people to come join you, make sure to select that option in the GitHub Project Issue above. 
 
-We'll label your issue as `recruiting` so others can easily [search](https://github.com/Green-Software-Foundation/hack/issues?q=is%3Aopen+is%3Aissue+label%3Arecruiting) for projects to that are looking for help. 
+We'll label your issue as `recruiting` so others can easily [search](https://github.com/Green-Software-Foundation/hack/issues?q=is%3Aopen+is%3Aissue+label%3Arecruiting) for projects that are looking for help. 
 
-We also recommend you use the [Match Matching Forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/matchmaking) to recruit people to your project if you need extra team members. Just post a discussion with details of your project, make sure to put in the title information about the types of skills you are looking for.
+We also recommend you use the [Match Matching Forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/matchmaking) to recruit people to your project if you need extra team members. Just post a discussion with details of your project, and make sure to put in the title information about the skills you are looking for.
 
 > [!IMPORTANT]  
-> To add an individual to the project team, the project lead must edit the project issue and add the persons GitHub handle to the section in the issue labelled **Project Team**. This is how the hackathon team will determine whether someone is officially part of the team.
+> To add an individual to the project team, the project lead must edit the project issue and add the person's GitHub handle to the section in the issue labeled **Project Team**. This is how the hackathon team will determine whether someone is officially part of the team.
 
 
 ## Register your project
 
-When you are ready to officially register your project, **every member of the team** needs to need to:
+When you are ready to officially register your project, **every member of the team** needs to:
 
 👉 [Register on the carbon hack website](https://hack.greensoftware.foundation/register).
 
 **Congratulations, you are officially a hackathon project!**
 
-After you registration we’ll add you to the database and email you privately so you have a dedicated channel of communication and direct access to the Impact Framework team. Registering also opens the doors to offers from community partners (e.g. cloud credits or free API keys).
+After you register, we’ll add you to the database and email you privately so you have a dedicated channel of communication and direct access to the Impact Framework team. Registering also opens the doors to offers from community partners (e.g. cloud credits or free API keys).
 
 ## Hack!
 
 Build your solution and prepare to submit it for judging before the hackathon finishes.
 
-If you need support along the way it can be accessed in a variety of ways:
+If you need support along the way, it can be accessed in a variety of ways:
 
 * Respond to the email conversation setup when you registered your project.
 * [Use the Discussions forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/project-support) to reach out to the Impact Framework team and the broader community.
@@ -79,18 +90,24 @@ If you need support along the way it can be accessed in a variety of ways:
 
 ## Submit your project for judging
 
-Once you are ready to submit your project for judging then please complete the submission form on the Carbon Hack website.
+Once you are ready to submit your project for judging, please complete the submission form on the Carbon Hack website.
 
 Please familiarise yourself with the [Prizes & Judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) before submitting to make you align with the key judging criteria.
 
-Still not sure? Ask questions in your project issue and the hackathon team will do they best to guide you.
+Still not sure? Ask questions in your project issue, and the hackathon team will do their best to guide you.
 
 > [!IMPORTANT]  
-> **The deadline for submissions is 7 April, 2024 at 23:59 GMT.**
+> **The deadline for submissions is 7 April 2024 at 23:59 GMT.**
 
 ---
 
 # I want to join a hackathon project
+
+```mermaid
+flowchart LR
+    A(Sign-up) --> B(Search) 
+    B --> C(Register)
+```
 
 ## Sign-up
 
@@ -108,4 +125,4 @@ There are 2 ways to find teams to join:
 
 ## Register
 
-Once you have joined a project and the project is ready please [register on the Carbon Hack website](https://hack.greensoftware.foundation/register) so we can associate you with the project.
+Once you have joined a project and the project is ready, please [register on the Carbon Hack website](https://hack.greensoftware.foundation/register) so we can associate you with the project.
