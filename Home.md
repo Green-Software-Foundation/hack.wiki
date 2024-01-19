@@ -34,7 +34,7 @@ This wiki contains all the key information about Carbon Hack 2024.
 | **March 18** | **Hackathon begins!** |
 | March 25 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
 | April 1 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
-| **April 7** | 23.59 UTC is the deadline for project registration & prize submission |
+| **April 7** | 23:59 UTC is the deadline for project registration & prize submission |
 | **April 8** | **End of Hackathon** |
 | April 9 | Shortlisting submissions |
 | April 12 | Judges deliberate and cast their vote |
