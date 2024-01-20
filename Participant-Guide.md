@@ -9,7 +9,7 @@ Welcome to Carbon Hack 2024, it's great that you're interested in taking part.
 
 To lead a Carbon Hack 24, follow these simple steps:
 
-1. [Sign-up](https://hack.greensoftware.foundation/#sign-up): this adds you to the main newsletter, which is how we keep you informed of important announcements.
+1. [Sign-up](https://grnsft.org/hack/github#sign-up): this adds you to the main newsletter, which is how we keep you informed of important announcements.
 2. Get [inspired](https://github.com/Green-Software-Foundation/hack/discussions/categories/develop-an-idea) 💡
 3. [Propose a project](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) on GitHub, ask questions to evolve your project idea and perhaps recruit a team.
 4. Build a [team](https://github.com/Green-Software-Foundation/hack/discussions/categories/matchmaking) (optional). If you already have a team or are planning to work solo, you can skip this - otherwise, we have mechanisms for you to recruit team members.
@@ -37,7 +37,7 @@ flowchart LR
 
 ## Sign-up
 
-If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://hack.greensoftware.foundation/#sign-up) and stay updated with all the important hackathon announcements and news.
+If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://grnsft.org/hack/github#sign-up) and stay updated with all the important hackathon announcements and news.
 
 ## Get inspired
 
@@ -111,7 +111,7 @@ flowchart LR
 
 ## Sign-up
 
-If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://hack.greensoftware.foundation/#sign-up) and stay updated with all the important hackathon announcements and news.
+If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://grnsft.org/hack/github#sign-up) and stay updated with all the important hackathon announcements and news.
 
 ## Search
 
