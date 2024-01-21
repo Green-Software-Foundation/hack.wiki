@@ -37,10 +37,8 @@ flowchart LR
 
 ## Sign-up
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/l4iPGwoDDXA?si=MheUnyD9E0nk28Ih" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+[<img src="https://i.ytimg.com/vi/Hc79sDi3f0U/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=Hc79sDi3f0U "Now in Android: 55")
 
-[![Now in Android: 55](https://i.ytimg.com/vi/Hc79sDi3f0U/maxresdefault.jpg)]
-(https://www.youtube.com/watch?v=Hc79sDi3f0U "Now in Android: 55")
 
 
 If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://grnsft.org/hack/github#sign-up) and stay updated with all the important hackathon announcements and news.
