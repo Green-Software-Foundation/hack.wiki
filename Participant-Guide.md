@@ -45,7 +45,7 @@ If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://
 
 ## Get inspired
 
-[<img src="https://i.ytimg.com/vi/HlG51L75SVM/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=HlG51L75SVM&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=3" Get Inspired")
+[<img src="https://i.ytimg.com/vi/HlG51L75SVM/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=HlG51L75SVM&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=3 "Get Inspired")
 
 If you already have a good idea of what you want to build in the hackathon, jump to the next step. If you need some inspiration, then head to the [ideas discussions forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/develop-an-idea).
 
@@ -65,7 +65,7 @@ Once you have an idea for a project you'd like to work on, the next step is to s
 
 ## Build a team (optional)
 
-[<img src="https://i.ytimg.com/vi/l4iPGwoDDXA/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=Ier42DxOO9o&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=5 "Match making")
+[<img src="https://i.ytimg.com/vi/Ier42DxOO9o/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=Ier42DxOO9o&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=5 "Match making")
 
 If you are looking for people to come join you, make sure to select that option in the GitHub Project Issue above. 
 
