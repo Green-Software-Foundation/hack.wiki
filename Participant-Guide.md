@@ -115,6 +115,8 @@ Still not sure? Ask questions in your project issue, and the hackathon team will
 
 # I want to join a hackathon project
 
+[<img src="https://i.ytimg.com/vi/ufiPuezYyI4/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=ufiPuezYyI4&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=7 "Overview")
+
 ```mermaid
 flowchart LR
     A(Sign-up) --> B(Search) 
