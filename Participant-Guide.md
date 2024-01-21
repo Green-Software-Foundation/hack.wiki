@@ -37,13 +37,13 @@ flowchart LR
 > * All projects for judging must be **submitted by 7 April 2024, 23:59 GMT**
 > * **Awards ceremony** will be held on 18 April
 
-## Sign-up
+## 1. Sign-up
 
 [<img src="https://i.ytimg.com/vi/oibJq_bpZ0o/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=oibJq_bpZ0o&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=2"Signup")
 
 If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://grnsft.org/hack/github#sign-up) and stay updated with all the important hackathon announcements and news.
 
-## Get inspired
+## 2. Get inspired
 
 [<img src="https://i.ytimg.com/vi/HlG51L75SVM/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=HlG51L75SVM&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=3 "Get Inspired")
 
@@ -54,7 +54,7 @@ This forum has some ideas that are seeded by the Impact Framework core team, jud
 > [!NOTE] 
 > **Still not sure what to build?** [Join Hackathon Prep sessions](https://grnsft.org/hack/live/landing-page) every Monday, 14:30 GMT, for our regular live stream, which explains how the Impact Framework works, and shares hack project ideas.
 
-## Propose a project
+## 3. Propose a project
 
 [<img src="https://i.ytimg.com/vi/l4iPGwoDDXA/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=84G7fk0S2RI&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=4 "Propose a project")
 
@@ -77,7 +77,7 @@ We also recommend you use the [Match Matching Forum](https://github.com/Green-So
 > To add an individual to the project team, the project lead must edit the project issue and add the person's GitHub handle to the section in the issue labeled **Project Team**. This is how the hackathon team will determine whether someone is officially part of the team.
 
 
-## Register your project
+## 4. Register your project
 
 [<img src="https://i.ytimg.com/vi/M0MqWMGfPIc/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=M0MqWMGfPIc&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=6 "Overview")
 
@@ -89,7 +89,7 @@ When you are ready to officially register your project, **every member of the te
 
 After you register, we’ll add you to the database and email you privately so you have a dedicated channel of communication and direct access to the Impact Framework team. Registering also opens the doors to offers from community partners (e.g. cloud credits or free API keys).
 
-## Hack!
+## 5. Hack!
 
 Build your solution and prepare to submit it for judging before the hackathon finishes.
 
@@ -100,7 +100,7 @@ If you need support along the way, it can be accessed in a variety of ways:
 * The [Impact Framework website](https://if.greensoftware.foundation/) contains resources such as tutorials, guides, webinars, and case studies on IF and other green software tools and practices. 
 * Connect with other participants, experts, and the organizers of Carbon Hack 24 through the GitHub [Discussions forum](https://github.com/Green-Software-Foundation/hack/discussions) and the social media channels of the Green Software Foundation.
 
-## Submit your project for judging
+## 6. Submit your project for judging
 
 Once you are ready to submit your project for judging, please complete the submission form on the Carbon Hack website.
 
