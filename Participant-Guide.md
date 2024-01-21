@@ -37,6 +37,8 @@ flowchart LR
 
 ## Sign-up
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/l4iPGwoDDXA?si=MheUnyD9E0nk28Ih" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://grnsft.org/hack/github#sign-up) and stay updated with all the important hackathon announcements and news.
 
 ## Get inspired
