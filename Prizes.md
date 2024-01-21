@@ -1,3 +1,11 @@
+Here, you will find details of the prizes, how each prize will be judged, and the judging process itself.
+
+* [Prize Overview](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#overview)
+* [Judging Criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#judging-criteria)
+* [Judging Process](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#judging-process)
+
+# Overview
+
 After the hackathon ends on 8th April 2024, our judges will work to award **cash prizes across key areas**:
 
 ### 💧 Beyond Carbon
@@ -16,7 +24,7 @@ Best contribution to the Impact Framework tool itself. Add a new feature or enha
 
 We are also keen to broaden the opportunities for those who are studying, so we have specific prizes for Undergraduate Students and Under 18s, drawn from across the main categories.
 
-# Prizes
+# Judging Criteria
 
 Each prize will be judged against the following criteria:
 
@@ -79,7 +87,7 @@ A model plugin that enables people to measure impacts beyond carbon. For example
 **Roadmap Alignment**
 * Consider how well the hackathon contributions align with the long-term goals and roadmap of the open-source project. Assess whether the proposed changes are sustainable and fit the project's vision for future development.
 
-# Judging Criteria
+# Judging Process
 
 ## Judging
 - Each prize will have 3 criteria to judge the prizes by, and each criterion will be scored 1-5, 5 being the best score.
