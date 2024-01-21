@@ -39,11 +39,13 @@ flowchart LR
 
 ## Sign-up
 
-
+[<img src="https://i.ytimg.com/vi/oibJq_bpZ0o/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=oibJq_bpZ0o&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=2"Signup")
 
 If you haven’t already, 👉 [sign up for the Carbon Hack newsletter](https://grnsft.org/hack/github#sign-up) and stay updated with all the important hackathon announcements and news.
 
 ## Get inspired
+
+[<img src="https://i.ytimg.com/vi/HlG51L75SVM/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=HlG51L75SVM&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=3" Get Inspired")
 
 If you already have a good idea of what you want to build in the hackathon, jump to the next step. If you need some inspiration, then head to the [ideas discussions forum](https://github.com/Green-Software-Foundation/hack/discussions/categories/develop-an-idea).
 
@@ -54,12 +56,16 @@ This forum has some ideas that are seeded by the Impact Framework core team, jud
 
 ## Propose a project
 
+[<img src="https://i.ytimg.com/vi/l4iPGwoDDXA/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=84G7fk0S2RI&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=4 "Propose a project")
+
 Once you have an idea for a project you'd like to work on, the next step is to submit a GitHub Issue using the 👉 [New Project Issue Template](https://github.com/Green-Software-Foundation/hack/issues/new?assignees=&labels=draft&projects=Green-Software-Foundation%2Fprojects%2F47&template=hackathon-project.yml&title=%5BYour+project+name%5D) with some basic details of your project.
 
 > [!NOTE]  
 > It doesn't need to be fully thought out; mentors from the Impact Framework project are watching over that repo and will comment, offering guidance and advice. We all are so excited you are taking part and want you to create the best possible version of your project. If you have any questions for them - add them to your issue, and they will respond!
 
 ## Build a team (optional)
+
+[<img src="https://i.ytimg.com/vi/l4iPGwoDDXA/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=Ier42DxOO9o&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=5 "Match making")
 
 If you are looking for people to come join you, make sure to select that option in the GitHub Project Issue above. 
 
@@ -72,6 +78,8 @@ We also recommend you use the [Match Matching Forum](https://github.com/Green-So
 
 
 ## Register your project
+
+[<img src="https://i.ytimg.com/vi/M0MqWMGfPIc/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=M0MqWMGfPIc&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=6 "Overview")
 
 When you are ready to officially register your project, **every member of the team** needs to:
 
