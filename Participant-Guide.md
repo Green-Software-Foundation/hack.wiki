@@ -7,6 +7,8 @@ Welcome to Carbon Hack 2024, it's great that you're interested in taking part.
 
 # I want to lead a hackathon project
 
+[<img src="https://i.ytimg.com/vi/l4iPGwoDDXA/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=l4iPGwoDDXA&list=PLPDOrOxOHQcM5Wc_mLG4AmhaqU1ByHCN-&index=1 "Overview")
+
 To lead a Carbon Hack 24, follow these simple steps:
 
 1. [Sign-up](https://grnsft.org/hack/github#sign-up): this adds you to the main newsletter, which is how we keep you informed of important announcements.
@@ -36,8 +38,6 @@ flowchart LR
 > * **Awards ceremony** will be held on 18 April
 
 ## Sign-up
-
-[<img src="https://i.ytimg.com/vi/Hc79sDi3f0U/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=Hc79sDi3f0U "Now in Android: 55")
 
 
 
