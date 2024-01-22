@@ -19,7 +19,7 @@ Twitter/X:
 
 ## Share your ideas
 
-If you've an idea for a hackathon project please do [start a discussion](https://github.com/Green-Software-Foundation/hack/discussions/categories/pitch-an-idea).
+If you've an idea for a hackathon project please do [start a discussion](https://github.com/Green-Software-Foundation/hack/discussions/categories/develop-an-idea).
 
 ## Act as a mentor
 We are very keen for folks who are experienced in measuring the environmental impact of software to support our teams. 
