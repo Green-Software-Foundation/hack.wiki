@@ -30,6 +30,14 @@ Judges are drawn from the organizations sponsoring Carbon Hack 2024, as well as 
 
 Our vision is to unleash the creative potential of developers who care about the planet and want to make a difference. We believe that software can be a powerful tool for reducing carbon emissions and promoting sustainability, and we want to celebrate the innovative solutions that you will create and share with the world. By participating in the Hackathon, you are not only demonstrating your skills and passion, but also inspiring others to join the Green Software movement and make an impact for the future.
 
+## What is the deadline for submitting your project?
+
+Project registration and judging submission closes at 23:59 on 7th April 2024.
+
+You must have raised your project in GitHub and submitted the forms on hack.greensoftware.foundation before that date.
+
+You can register your project at any point before that.
+
 ---
 
 # Participation
