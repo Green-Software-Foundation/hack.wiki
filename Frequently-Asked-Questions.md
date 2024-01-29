@@ -82,3 +82,9 @@ To work with IF, you will also need to install the Impact CLI and have access to
 ## How much time does it take to create a manifest/YAML file?
 
 The absolute simplest single model case might take 10 mins for someone with some prior exposure to the syntax. For a new user perhaps longer to get the structure and syntax sorted. We have users with >450,000 line manifest files that probably took weeks to organize.
+
+## How can I contribute to the Impact Framework itself?
+
+We welcome contributions to IF whether they are part of the hackathon or not.
+
+Please visit the [Impact Framework GitHub repository](https://github.com/Green-Software-Foundation/if/issues) and look for issues labelled "good first issue" or "help wanted".
