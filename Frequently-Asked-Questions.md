@@ -1,6 +1,10 @@
 #### ❓ _Do you have a question that isn't covered here? Raise it in [**Discussions**](https://github.com/Green-Software-Foundation/hack/discussions/categories/ask-anything)_ ❓
 
----
+* [Carbon Hack 2024](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#carbon-hack-2024)
+* [Participation](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#participation)
+* [Impact Framework](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#impact-framework)
+
+<br>
 
 # Carbon Hack 2024
 
@@ -38,7 +42,7 @@ You must have raised your project in GitHub and submitted the forms on hack.gree
 
 You can register your project at any point before that.
 
----
+<br>
 
 # Participation
 
@@ -65,7 +69,7 @@ No, because all interactions are designed to be on GitHub. [Use Discussions](htt
 
 If you are looking to join a project or contribute to an existing project idea submitted, we recommend commenting within an idea issue.
 
----
+<br>
 
 # Impact Framework
 
