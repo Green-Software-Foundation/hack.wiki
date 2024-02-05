@@ -21,10 +21,6 @@ This wiki contains all the key information about Carbon Hack 2024.
 
 | Date | Event|
 |---|---|
-| January 15 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
-| **January 22** | **Project registration opens** |
-| January 22 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
-| January 29 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
 | February 5 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
 | February 12 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
 | February 19 | Live Hackathon Prep and Q&A Session with IF contributors and guests |
