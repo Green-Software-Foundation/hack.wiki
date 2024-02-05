@@ -38,7 +38,7 @@ This wiki contains all the key information about Carbon Hack 2024.
 
 ## 📺 Live Streams
 
-* [YouTube Playlist of all sessions](https://www.youtube.com/watch?v=uKQSynnKD7c&list=PLPDOrOxOHQcOmidfGov7s2vft5I43ozn-)
+* [YouTube Playlist of all sessions](https://www.youtube.com/playlist?list=PLPDOrOxOHQcOmidfGov7s2vft5I43ozn-)
 
 ## 📃 Terms & Conditions
 
