@@ -73,19 +73,20 @@ A model plugin that enables people to measure impacts beyond carbon. For example
 **Clarity**
 * Evaluate how well the technical content communicates complex concepts. Assess if the tutorials and videos are clear, concise, and accessible to a diverse audience, including those with varying levels of expertise.
 
-**Problem-Solving** 
-* Effective tutorials address common issues or challenges that users may encounter. They provide troubleshooting tips and solutions, fostering a problem-solving mindset among learners.
+**Innovation**
+* Evaluate the degree of innovation and creativity demonstrated. Did they introduce novel ideas and approaches? Look for unique features, inventive solutions, or unconventional methods the team employs.
 
-## ✨ Best Contribution to the Framework
+## ✨ Best Contribution
 
 **Innovation and Creativity** 👩🏽‍⚖️
 * Judge the innovative approaches and creative solutions introduced during the hackathon. Look for contributions that bring new ideas, improvements, or novel features to the open-source project.
 
-**Contribution Impact**
-* Evaluate the impact and significance of contributions made during the hackathon on the specific open-source project. Consider factors such as the enhancement of features, bug fixes, and overall project advancement.
+**Alignment**
+* Evaluate how aligned the solution is with the goals and philosophy of the Impact Framework. Transparency, verifiability, flexibility, modularity, neutrality, see: https://if.greensoftware.foundation/major-concepts/design-philosophy
 
-**Roadmap Alignment**
-* Consider how well the hackathon contributions align with the long-term goals and roadmap of the open-source project. Assess whether the proposed changes are sustainable and fit the project's vision for future development.
+**User Experience** 
+* For *user-focused contributions*, evaluate how easily users can navigate through the system or interact with the tool. Consider factors such as the simplicity of the user interface, clarity of instructions, and efficiency of workflows. Solutions that require a minimal learning curve and provide a seamless user experience should receive a higher score.
+* For *developer-focused contributions*, evaluate the developer experience and integration capabilities of the solution. Assess how easily developers can integrate the solution into existing workflows or projects. Evaluate the developer experience regarding ease of setup, clarity of documentation, and support for common development practices. A higher score should be given to solutions that prioritize developer experience and facilitate smooth integration with other tools and technologies.
 
 # Judging Process
 
