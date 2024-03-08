@@ -9,16 +9,16 @@ Here, you will find details of the prizes, how each prize will be judged, and th
 After the hackathon ends on 8th April 2024, our judges will work to award **cash prizes across key areas**:
 
 ### 💧 Beyond Carbon
-A model plugin that enables people to measure impacts beyond carbon. (e.g., water, waste, air quality).
+A plugin that enables people to measure impacts beyond carbon. The plugin must output an environmental impact (e.g., water, waste, air quality).
 
 ### 📦 Best Plugin
 A plugin that best supports and enhances the Impact Framework ecosystem.
 
 ### 📝 Best Content
-Best content published about Impact Framework, an article, tutorial, video, or how-to guide.
+Best educational content published about Impact Framework, a case-story applying IF to a domain, tutorial, or video
 
-### ✨ Best Contribution to the Framework
-Best contribution to the Impact Framework tool itself. Add a new feature or enhance an existing one to the core Impact Framework codebase.
+### ✨ Best Contribution
+Any software solution that helps makes Impact Framework easier to use, for users creating/running manifest file and developers building plugins. This does not have to be a plugin and can be a separate application entirely.
 
 ### 🎓 Best Undergraduate & Under 18
 
