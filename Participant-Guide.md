@@ -17,7 +17,7 @@ To lead a Carbon Hack 24, follow these simple steps:
 4. Build a [team](https://github.com/Green-Software-Foundation/hack/discussions/categories/matchmaking) (optional). If you already have a team or are planning to work solo, you can skip this - otherwise, we have mechanisms for you to recruit team members.
 5. When ready [register your project](https://hack.greensoftware.foundation/register) to officially take part.
 6. Hack!👩🏽‍💻
-7. When complete [submit your solution](https://hack.greensoftware.foundation/submit) for judging.
+7. When complete [submit your solution](https://hack.greensoftware.foundation/solution) for judging.
 
 ```mermaid
 flowchart LR
