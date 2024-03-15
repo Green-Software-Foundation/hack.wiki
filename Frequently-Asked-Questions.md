@@ -94,6 +94,8 @@ We welcome contributions to IF whether they are part of the hackathon or not.
 
 Please visit the [Impact Framework GitHub repository](https://github.com/Green-Software-Foundation/if/issues) and look for issues labelled "good first issue" or "help wanted".
 
+<br>
+
 # Prizes & Judging
 
 ## How will media elements factor into judging alongside core functionality?
