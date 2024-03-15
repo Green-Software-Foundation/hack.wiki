@@ -3,7 +3,7 @@
 * [Carbon Hack 2024](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#carbon-hack-2024)
 * [Participation](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#participation)
 * [Impact Framework](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#impact-framework)
-* [Impact Framework](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#prizes--judging)
+* [Prizes & Judging](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#prizes--judging)
 
 <br>
 
