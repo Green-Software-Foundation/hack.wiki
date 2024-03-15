@@ -98,14 +98,26 @@ Please visit the [Impact Framework GitHub repository](https://github.com/Green-S
 
 ## How will media elements factor into judging alongside core functionality?
 
+TBC
+
 ## Are there any preferred or restricted media formats?
+
+* Video submissions should be uploaded to YouTube and linked from their in your submission
 
 ## How can we submit code?
 
 ## How should we package and submit code spanning multiple repositories?
 
+TBC
+
 ## Will multi-part projects be evaluated holistically or by individual components?
+
+TBC
 
 ## Will the submission be run for testing, or only reviewed based on source code and data?**
 
+TBC
+
 ## What is the preferred format for supporting documentation?
+
+TBC
