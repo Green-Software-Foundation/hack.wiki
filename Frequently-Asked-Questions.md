@@ -78,11 +78,11 @@ If you are looking to join a project or contribute to an existing project idea s
 
 [Impact Framework (IF)](https://if.greensoftware.foundation) aims to make the environmental impacts of software easier to calculate and share.
 
-IF allows you to calculate the environmental impacts, such as carbon, of your software applications without writing any code. All you have to do is write a simple manifest file, known as an `impl` and IF handles the rest.
+IF allows you to calculate the environmental impacts, such as carbon, of your software applications without writing any code. All you have to do is write a simple manifest file and IF handles the rest.
 
-The project is entirely open source and composability is a core design principle - we want you to be able to create your own models and plug them in to our framework, or pick from a broad universe of open source models created by others.
+The project is entirely open source and composability is a core design principle - we want you to be able to create your own plugins and use them in our framework, or pick from a broad universe of open source models created by others.
 
-To work with IF, you will also need to install the Impact CLI and have access to the Impact Framework repository.
+To work with IF, you will also need to install the Impact Engine CLI and have access to the Impact Framework repository.
 
 ## How much time does it take to create a manifest/YAML file?
 
