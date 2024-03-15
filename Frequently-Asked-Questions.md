@@ -92,3 +92,19 @@ The absolute simplest single model case might take 10 mins for someone with some
 We welcome contributions to IF whether they are part of the hackathon or not.
 
 Please visit the [Impact Framework GitHub repository](https://github.com/Green-Software-Foundation/if/issues) and look for issues labelled "good first issue" or "help wanted".
+
+# Prizes & Judging
+
+## How will media elements factor into judging alongside core functionality?
+
+## Are there any preferred or restricted media formats?
+
+## How can we submit code?
+
+## How should we package and submit code spanning multiple repositories?
+
+## Will multi-part projects be evaluated holistically or by individual components?
+
+## Will the submission be run for testing, or only reviewed based on source code and data?**
+
+## What is the preferred format for supporting documentation?
