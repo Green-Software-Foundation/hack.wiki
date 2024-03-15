@@ -106,6 +106,8 @@ TBC
 
 ## How can we submit code?
 
+TBC
+
 ## How should we package and submit code spanning multiple repositories?
 
 TBC
@@ -114,7 +116,7 @@ TBC
 
 TBC
 
-## Will the submission be run for testing, or only reviewed based on source code and data?**
+## Will the submission be run for testing, or only reviewed based on source code and data?
 
 TBC
 
