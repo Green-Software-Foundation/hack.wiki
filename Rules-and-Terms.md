@@ -19,7 +19,7 @@
 ### Hack Team Registration
 * Hack teams must only have one lead.
 * To register a project team, there must be a Github issue with the details of the project and list of team members. 
-* Hack teams must be minimum 1 person and maximum 5 people.
+* Hack teams must be minimum 1 person. There is no maximum team size.
 * All entrants must register by 23:59 UTC 7th April via the Registration form to be eligible for judging, however earlier registration is preferable to receive support from the GSF team and member organisations.
 * You must participate and register in only one hack team each (as a participant or as the lead).
 * Individuals from GSF Member organisations with roles as Project Leads and/or Working Group Chairs can participate and register in a Hack team. 
