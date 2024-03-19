@@ -98,6 +98,10 @@ Please visit the [Impact Framework GitHub repository](https://github.com/Green-S
 
 # Prizes & Judging
 
+## Who needs to complete the project submission form?
+
+Only Project Leads need to complete the process.
+
 ## How will media elements factor into judging alongside core functionality?
 
 TBC
