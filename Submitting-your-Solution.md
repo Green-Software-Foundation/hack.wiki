@@ -46,7 +46,7 @@ Update the Description field on your existing project issue with the following s
 | Inspiration | Tell us what inspired you to develop the solution | 150 |
 | Challenges | Share the challenges you ran into | 150 |
 | Accomplishments | Share what you are most proud of | 150 |
-| Learners | Share what you learned while hacking | 150 |
+| Learnings | Share what you learned while hacking | 150 |
 | What's next? | How will your solution contribute long term to the Impact Framework eco-system |  200 |
 | Terms of Participation | Please keep the existing checkbox |
 
