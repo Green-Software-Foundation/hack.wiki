@@ -58,3 +58,7 @@ The final step is to complete the submission form on the Carbon Hack website:
 > **We are just putting the finishes touches to the form. It will be ready soon.**
 
 You will receive email confirmation of your submission within 24 hours.
+
+## Have Questions?
+
+The [Frequently Asked Questions](https://github.com/Green-Software-Foundation/hack/wiki/Frequently-Asked-Questions#prizes--judging) contains additional information on how to organise your submission.
