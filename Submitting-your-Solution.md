@@ -1,0 +1,62 @@
+# Submit your project for judging
+
+To be eligible for a [Carbon Hack 24 prize](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) you must submit your project for judging.
+
+This year we are asking **Project Leads** to take 3 simple steps:
+
+1. Prepare a video submission
+2. Update your project's GitHub issue
+3. Complete a form on the Carbon Hack website
+
+Please familiarise yourself with the [Prizes & Judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) before submitting to make you align with the key judging criteria. View the [timeline for judging and awards.](https://github.com/Green-Software-Foundation/hack/wiki).
+
+Still not sure? Ask questions in your project issue, and the hackathon team will do their best to guide you.
+
+> [!IMPORTANT]  
+> **The deadline for submissions is 7 April 2024 at 23:59 GMT.**
+
+## 1. Prepare a video submission
+
+We are asking teams to prepare a short video demoing their hack project. We want to see what teams have built, not just a presentation.
+
+* Videos should be no more than 3 minutes long
+* Show us what you have actually built - We want to see a demo not a presentation
+* Use our video presentation template
+* Upload to YouTube
+
+> [!WARNING]  
+> **We are just putting the finishes touches to the video presentation template. It will be ready soon.**
+
+## 2. Update your GitHub issue
+
+The bulk of your submission's content should be added to your [project hackathon issue](https://github.com/Green-Software-Foundation/hack/issues), this is where our  judges will look when they are reviewing the projects.
+
+Update the Description field on your existing project issue with the following sections:
+
+| Section | Guidance  | Word limit |
+|---|---|---|
+| Summary | A brief overview of your project | 100 |
+| Problems |  Describe the problems the solution addresses | 200 |
+| Application | Describe what the solution actually does | 200 |
+| Prize category |  Specific [prize category](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) and explain how what you built meets that judging criteria | 200 |
+| Video |  A link to your video submission on YouTube | - |
+| Artefacts | Link to the code or content | - |
+| Usage | Link to usage instructions if applicable | - |
+| Process | Describe how you developed the solution | 150 |
+| Inspiration | Tell us what inspired you to develop the solution | 150 |
+| Challenges | Share the challenges you ran into | 150 |
+| Accomplishments | Share what you are most proud of | 150 |
+| Learners | Share what you learned while hacking | 150 |
+| What's next? | How will your solution contribute long term to the Impact Framework eco-system |  200 |
+| Terms of Participation | Please keep the existing checkbox |
+
+For further guidance review our [example project issue](https://github.com/Green-Software-Foundation/hack/issues/104).
+
+## 3. Submit on the Carbon Hack website
+
+The final step is to complete the submission form on the Carbon Hack website: 
+
+> [!WARNING]  
+> **We are just putting the finishes touches to the form. It will be ready soon.**
+
+You will receive email confirmation of your submission within 24 hours.
