@@ -112,20 +112,27 @@ Video submissions should be uploaded to YouTube and linked from there in your su
 
 ## How can we submit code?
 
-TBC
+For plugins, you should commit code to your own Github repository, and *not* raise pull requests against the IF core repositories. Your plugins should live entirely in a repository that you control. You can then run your plugin from IF by following the instructions [here](https://if.greensoftware.foundation/developers/how-to-build-plugins#step-4-load-your-plugin-into-if). 
+You could also publish your plugin code as an npm package if you prefer.
+
+To submit your code you can provide the link to the Github repository or npm package so that the judges can run your plugin in their own local copy of IF.
+
+Contributions to the framework itself can be submitted by PR to the relevant IF repository, or to a forked copy. As long as you provide a link that allows the judges to see precisely the code you want to be judged, it is ok. Please make it very clear in any PR that it represents a hackathon submission. Note that even if we like your changes - even if you win a prize - there is no guarantee the PR will be merged in.
+
+Content contributions can also be managed in your own Github repository or other suitable platform (you can, for example, publish to your own website, substack, blog etc) and provide the link, as long as judges can freely read it without requiring any sign-up, subscriptions or payment.
 
 ## How should we package and submit code spanning multiple repositories?
 
-TBC
+You can provide links to each component repository. Please make it clear to the judges how the different components work together and provide detailed documentation
 
 ## Will multi-part projects be evaluated holistically or by individual components?
 
-TBC
+It is up to you to decide what you want to be judged as your submission for the hackathon. Please describe in your submission what is in the scope of your submission. The judges will evaluate everything you define as in scope.
 
 ## Will the submission be run for testing, or only reviewed based on source code and data?
 
-TBC
+The judges are unlikely to undertake a detailed technical review of your source code. They will be more likely to run your code locally to see that it functions as expected and then judge it based on the qualitative benefits it is likely to confer on the IF and the wider IF community.
 
 ## What is the preferred format for supporting documentation?
 
-TBC
+We are flexible on the format, but typically we would expect markdown files in your Github repository, but we will also be happy with e.g. HackMD pages, or if you host the docs on your website that's fine too.
