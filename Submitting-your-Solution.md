@@ -31,7 +31,7 @@ We are asking teams to prepare a short video demoing their hack project. We want
 
 The bulk of your submission's content should be added to your [project hackathon issue](https://github.com/Green-Software-Foundation/hack/issues), this is where our  judges will look when they are reviewing the projects.
 
-Update the Description field on your existing project issue with the following sections:
+Update the Description field on your existing project issue and add the following sections:
 
 | Section | Guidance  | Word limit |
 |---|---|---|
@@ -49,7 +49,6 @@ Update the Description field on your existing project issue with the following s
 | Accomplishments | Share what you are most proud of | 150 |
 | Learnings | Share what you learned while hacking | 150 |
 | What's next? | How will your solution contribute long term to the Impact Framework eco-system |  200 |
-| Terms of Participation | Please keep the existing checkbox |
 
 For further guidance review our [example project issue](https://github.com/Green-Software-Foundation/hack/issues/104).
 
