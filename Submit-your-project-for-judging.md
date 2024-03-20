@@ -1,5 +1,3 @@
-# Submit your project for judging
-
 To be eligible for a [Carbon Hack 24 prize](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) you must submit your project for judging.
 
 This year we are asking **Project Leads** to take 3 simple steps:
