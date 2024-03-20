@@ -108,7 +108,7 @@ Video submissions and content provided on the GitHub issue will be used by the j
 
 ## Are there any preferred or restricted media formats?
 
-* Video submissions should be uploaded to YouTube and linked from there in your submission.
+Video submissions should be uploaded to YouTube and linked from there in your submission.
 
 ## How can we submit code?
 
