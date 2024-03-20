@@ -127,5 +127,6 @@ Evaluate the overall code quality. A cleanly written codebase contributes to the
 # Project submission
 - When teams submit their solution, they must first decide the prize they are going for.
 - Each prize category has different criteria; their submission should contain content and data supporting each criterion.
-- Read the [submission guidelines](https://github.com/Green-Software-Foundation/hack/wiki/Submitting-your-Solution)
 - The judges will use this information and whatever else they think is helpful to judge their score.
+
+Read the [submission guidelines](https://github.com/Green-Software-Foundation/hack/wiki/Submitting-your-Solution) to understand how to submit your project for judging.
