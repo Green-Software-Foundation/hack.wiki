@@ -118,14 +118,13 @@ Is the project well-documented, and does it provide transparency in its methodol
 
 Evaluate the overall code quality. A cleanly written codebase contributes to the project's maintainability and long-term success.
 
-## Project submissions
-- When teams submit their solution, they must first decide the prize they are going for.
-- Each prize category has different criteria; their submission should contain content and data supporting each criterion.
-- Read the [submission guidelines](https://github.com/Green-Software-Foundation/hack/wiki/Submitting-your-Solution)
-- The judges will use this information and whatever else they think is helpful to judge their score.
-
 ## Accessory Prizes
 - **Under 18s** and **Best Undergraduate** are prizes you are automatically entered into regardless; you don't select these. 
 - You might win a main prize **PLUS** an accessory prize if your solution is excellent.
 - Or you might only win the accessory prize if you scored the highest among all your accessory prize teams but not enough of a score to win a main prize.
 
+# Project submission
+- When teams submit their solution, they must first decide the prize they are going for.
+- Each prize category has different criteria; their submission should contain content and data supporting each criterion.
+- Read the [submission guidelines](https://github.com/Green-Software-Foundation/hack/wiki/Submitting-your-Solution)
+- The judges will use this information and whatever else they think is helpful to judge their score.
