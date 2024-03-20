@@ -38,7 +38,8 @@ Update the Description field on your existing project issue with the following s
 | Summary | A brief overview of your project | 100 |
 | Problems |  Describe the problems the solution addresses | 200 |
 | Application | Describe what the solution actually does | 200 |
-| Prize category |  Specific [prize category](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) and explain how what you built meets that judging criteria | 200 |
+| Prize category |  Specify which [prize category](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) you are entering | - |
+| Judging criteria |  Explain how what you built meets the [judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#judging-criteria) for your prize category | 200 |
 | Video |  A link to your video submission on YouTube | - |
 | Artefacts | Link to the code or content | - |
 | Usage | Link to usage instructions if applicable | - |
