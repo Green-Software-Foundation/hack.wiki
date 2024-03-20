@@ -3,7 +3,7 @@ Here, you will find details of the prizes, how each prize will be judged, and th
 * [Prize Overview](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#overview)
 * [Judging Criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#judging-criteria)
 * [Judging Process](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#judging-process)
-* [Judging Process](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#project-submission)
+* [Project Submission](https://github.com/Green-Software-Foundation/hack/wiki/Prizes#project-submission)
 
 # Overview
 
