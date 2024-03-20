@@ -10,7 +10,7 @@ This year we are asking **Project Leads** to take 3 simple steps:
 
 Please familiarise yourself with the [Prizes & Judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) before submitting to make you align with the key judging criteria. View the [timeline for judging and awards.](https://github.com/Green-Software-Foundation/hack/wiki).
 
-Still not sure? Ask questions in your project issue, and the hackathon team will do their best to guide you.
+Still not sure? Ask questions in your project issue or via email, and the hackathon team will do their best to guide you.
 
 > [!IMPORTANT]  
 > **The deadline for submissions is 7 April 2024 at 23:59 GMT.**
