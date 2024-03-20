@@ -98,17 +98,17 @@ Please visit the [Impact Framework GitHub repository](https://github.com/Green-S
 
 # Prizes & Judging
 
-## Who needs to complete the project submission form?
+## Who needs to complete the project submission process?
 
-Only Project Leads need to complete the process.
+Only Project Leads need to complete the process. We require only one submission per team.
 
 ## How will media elements factor into judging alongside core functionality?
 
-TBC
+Video submissions and content provided on the GitHub issue will be used by the judges to determine their score.
 
 ## Are there any preferred or restricted media formats?
 
-* Video submissions should be uploaded to YouTube and linked from their in your submission
+* Video submissions should be uploaded to YouTube and linked from there in your submission.
 
 ## How can we submit code?
 
