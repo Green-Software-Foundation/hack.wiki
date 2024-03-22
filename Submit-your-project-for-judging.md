@@ -17,11 +17,11 @@ We are asking teams to prepare a short video demoing their hack project. We want
 
 * Videos should be no more than 3 minutes long
 * Show us what you have actually built - We want to see a demo not a presentation
-* Use our video presentation template
+* Use our [video presentation template](https://docs.google.com/presentation/d/1HNXp3rDkmP2ZTkdEjG3DIPb0O_SNgiGaCbPcIbrGFbk/edit?usp=sharing) at the start of your video
+  * Add your name to the title
+  * Choose the appropriate prize category slide
 * Upload to YouTube
-
-> [!WARNING]  
-> **We are just putting the finishes touches to the video presentation template. It will be ready soon.**
+* Add the link to your content below
 
 ## 2. Update your GitHub issue
 
