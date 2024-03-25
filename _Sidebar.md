@@ -1,6 +1,7 @@
 ### Get Involved
 
 * [Participant Guide](https://github.com/Green-Software-Foundation/hack/wiki/Participant-Guide)
+* [Submit your Solution](https://github.com/Green-Software-Foundation/hack/wiki/Submit-your-project-for-judging)
 
 ### About the Hack
 
