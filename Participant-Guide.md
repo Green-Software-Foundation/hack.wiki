@@ -102,11 +102,7 @@ If you need support along the way, it can be accessed in a variety of ways:
 
 ## 7. Submit your project for judging
 
-Once you are ready to submit your project for judging, please complete the submission form on the Carbon Hack website.
-
-Please familiarise yourself with the [Prizes & Judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) before submitting to make you align with the key judging criteria.
-
-Still not sure? Ask questions in your project issue, and the hackathon team will do their best to guide you.
+Once your solution is ready, please follow the our guide on how to [**Submit your project for judging**](https://github.com/Green-Software-Foundation/hack/wiki/Submit-your-project-for-judging).
 
 > [!IMPORTANT]  
 > **The deadline for submissions is 7 April 2024 at 23:59 GMT.**
