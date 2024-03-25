@@ -102,7 +102,7 @@ If you need support along the way, it can be accessed in a variety of ways:
 
 ## 7. Submit your project for judging
 
-Once your solution is ready, please follow the our guide on how to [**Submit your project for judging**](https://github.com/Green-Software-Foundation/hack/wiki/Submit-your-project-for-judging).
+Once your solution is ready, please follow the steps to [**submit your project for judging**](https://github.com/Green-Software-Foundation/hack/wiki/Submit-your-project-for-judging).
 
 > [!IMPORTANT]  
 > **The deadline for submissions is 7 April 2024 at 23:59 GMT.**
