@@ -37,7 +37,7 @@ Our vision is to unleash the creative potential of developers who care about the
 
 ## What is the deadline for submitting your project?
 
-Project registration and judging submission closes at 23:59 on 7th April 2024.
+Project registration and judging submission closes at 23:59 on 8 April 2024.
 
 You must have raised your project in GitHub and submitted the forms on hack.greensoftware.foundation before that date.
 
