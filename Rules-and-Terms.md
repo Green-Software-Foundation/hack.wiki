@@ -20,7 +20,7 @@
 * Hack teams must only have one lead.
 * To register a project team, there must be a Github issue with the details of the project and list of team members. 
 * Hack teams must be minimum 1 person. There is no maximum team size.
-* All entrants must register by 23:59 UTC 7th April via the Registration form to be eligible for judging, however earlier registration is preferable to receive support from the GSF team and member organisations.
+* All entrants must register by 23:59 UTC 8 April via the Registration form to be eligible for judging, however earlier registration is preferable to receive support from the GSF team and member organisations.
 * You must participate and register in only one hack team each (as a participant or as the lead).
 * Individuals from GSF Member organisations with roles as Project Leads and/or Working Group Chairs can participate and register in a Hack team. 
 * Individuals from GSF Staff or contractors with the GSF cannot participate and register in a Hack team.
@@ -28,7 +28,7 @@
 * All participants in a Hack team wanting to be considered for the Under 18s Prize Category, must be Under 18 years of age at the time of registration (see Under 18s T&Cs below). 
 
 ### Hack Team Project Submission
-* To be eligible for judging every member of the Hack team, You must submit your Hack team project by 23:59 UTC 7th April via the Submission form.
+* To be eligible for judging every member of the Hack team, You must submit your Hack team project by 23:59 UTC 8 April via the Submission form.
 * Hack teams are only permitted to submit a maximum of one project. 
 
 ## Hack Terms & Conditions 
