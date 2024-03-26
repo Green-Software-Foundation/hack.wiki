@@ -30,6 +30,7 @@
 ### Hack Team Project Submission
 * To be eligible for judging the Project Lead must submit your Hack team project by 23:59 UTC 8 April via the Submission form.
 * Hack teams are only permitted to submit a maximum of one project.
+* In the case of multiple submissions from a person only the first submission will be taken into account.
 
 ## Hack Terms & Conditions 
 
