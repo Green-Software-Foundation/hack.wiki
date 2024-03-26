@@ -28,8 +28,8 @@
 * All participants in a Hack team wanting to be considered for the Under 18s Prize Category, must be Under 18 years of age at the time of registration (see Under 18s T&Cs below). 
 
 ### Hack Team Project Submission
-* To be eligible for judging every member of the Hack team, You must submit your Hack team project by 23:59 UTC 8 April via the Submission form.
-* Hack teams are only permitted to submit a maximum of one project. 
+* To be eligible for judging the Project Lead must submit your Hack team project by 23:59 UTC 8 April via the Submission form.
+* Hack teams are only permitted to submit a maximum of one project.
 
 ## Hack Terms & Conditions 
 
