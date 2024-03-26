@@ -89,6 +89,10 @@ A model plugin that enables people to measure impacts beyond carbon. For example
 * For *user-focused contributions*, evaluate how easily users can navigate through the system or interact with the tool. Consider factors such as the simplicity of the user interface, clarity of instructions, and efficiency of workflows. Solutions that require a minimal learning curve and provide a seamless user experience should receive a higher score.
 * For *developer-focused contributions*, evaluate the developer experience and integration capabilities of the solution. Assess how easily developers can integrate the solution into existing workflows or projects. Evaluate the developer experience regarding ease of setup, clarity of documentation, and support for common development practices. A higher score should be given to solutions that prioritize developer experience and facilitate smooth integration with other tools and technologies.
 
+# Judges
+
+[View the judging panel.](https://hack.greensoftware.foundation/#judges)
+
 # Judging Process
 
 ## Judging
