@@ -1,6 +1,6 @@
 To be eligible for a [Carbon Hack 24 prize](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) you must submit your project for judging.
 
-This year we are asking **Project Leads** to take 3 simple steps:
+This year we are asking teams to take 3 simple steps:
 
 1. Prepare a video submission
 2. Update your project's GitHub issue
