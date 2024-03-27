@@ -81,7 +81,7 @@ A model plugin that enables people to measure impacts beyond carbon. For example
 ## ✨ Best Contribution
 
 **Overall Impact 👩🏽‍⚖️**
-- What potential impact will this model have on the broader sustainability movement? *(potential upside)*
+- What potential impact will this contribution have on the broader sustainability movement? *(potential upside)*
 - What things need to happen for that impact to occur? *(chance of reaching the potential)*
 
 **Innovation and Creativity**
