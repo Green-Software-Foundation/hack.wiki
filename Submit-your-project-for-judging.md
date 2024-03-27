@@ -52,9 +52,9 @@ For further guidance review our [example project issue](https://github.com/Green
 
 The final step is to complete the submission form on the Carbon Hack website: 
 
-https://hack.greensoftware.foundation/solution/
+**https://hack.greensoftware.foundation/solution/**
 
-**ALL team members must complete the form before the deadline; if you have not submitted the form, you will not be listed as a team member of this project.**
+**ALL team members must complete the form before the deadline**; if you have not submitted the form, you will not be listed as a team member of this project.
 
 > [!WARNING]  
 > **The deadline for submissions is 8 April 2024 at 23:59 UTC.**
