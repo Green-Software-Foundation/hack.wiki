@@ -27,7 +27,7 @@ We are asking teams to prepare a short video demoing their hack project. We want
 
 The bulk of your submission's content should be added to your [project hackathon issue](https://github.com/Green-Software-Foundation/hack/issues), this is where our  judges will look when they are reviewing the projects.
 
-Update the Description field on your existing project issue and add the following sections:
+The project lead needs to update the Description field on your existing project issue and add the following sections:
 
 | Section | Guidance  | Word limit |
 |---|---|---|
