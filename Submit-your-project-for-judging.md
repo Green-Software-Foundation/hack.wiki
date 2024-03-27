@@ -8,7 +8,7 @@ This year we are asking **Project Leads** to take 3 simple steps:
 
 Please familiarise yourself with the [Prizes & Judging criteria](https://github.com/Green-Software-Foundation/hack/wiki/Prizes) before submitting to make you align with the key judging criteria. View the [timeline for judging and awards.](https://github.com/Green-Software-Foundation/hack/wiki).
 
-> [!IMPORTANT]  
+> [!WARNING]  
 > **The deadline for submissions is 8 April 2024 at 23:59 UTC.**
 
 ## 1. Prepare a video submission
@@ -52,10 +52,14 @@ For further guidance review our [example project issue](https://github.com/Green
 
 The final step is to complete the submission form on the Carbon Hack website: 
 
-> [!WARNING]  
-> **We are just putting the finishes touches to the form. It will be ready soon.**
+https://hack.greensoftware.foundation/solution/
 
-You will receive email confirmation of your submission within 24 hours.
+**ALL team members must complete the form before the deadline; if you have not submitted the form, you will not be listed as a team member of this project.**
+
+> [!WARNING]  
+> **The deadline for submissions is 8 April 2024 at 23:59 UTC.**
+
+You will receive email confirmation of your submission within 1 business day.
 
 ## Have Questions?
 
