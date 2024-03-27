@@ -56,10 +56,10 @@ The final step is to complete the submission form on the Carbon Hack website:
 
 **ALL team members must complete the form before the deadline**; if you have not submitted the form, you will not be listed as a team member of this project.
 
+You will receive email confirmation of your submission within 1 business day.
+
 > [!WARNING]  
 > **The deadline for submissions is 8 April 2024 at 23:59 UTC.**
-
-You will receive email confirmation of your submission within 1 business day.
 
 ## Have Questions?
 
