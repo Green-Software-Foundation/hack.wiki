@@ -52,7 +52,7 @@ For further guidance review our [example project issue](https://github.com/Green
 
 The final step is to complete the submission form on the Carbon Hack website: 
 
-**https://hack.greensoftware.foundation/solution/**
+**[hack.greensoftware.foundation/solution](https://hack.greensoftware.foundation/solution/)**
 
 **ALL team members must complete the form before the deadline**; if you have not submitted the form, you will not be listed as a team member of this project.
 
