@@ -28,7 +28,8 @@
 * All participants in a Hack team wanting to be considered for the Under 18s Prize Category, must be Under 18 years of age at the time of registration (see Under 18s T&Cs below). 
 
 ### Hack Team Project Submission
-* To be eligible for judging the Project Lead must submit your Hack team project by 23:59 UTC 8 April via the Submission form.
+* To be eligible for judging the Project Lead must submit your Hack team project by 23:59 UTC 8 April via the [submission form](https://hack.greensoftware.foundation/solution/).
+* All project team members must also complete the [submission form](https://hack.greensoftware.foundation/solution/).
 * Hack teams are only permitted to submit a maximum of one project.
 * In the case of multiple submissions from a person only the first submission will be taken into account.
 
