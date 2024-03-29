@@ -117,7 +117,7 @@ You could also publish your plugin code as an npm package if you prefer.
 
 To submit your code you can provide the link to the Github repository or npm package so that the judges can run your plugin in their own local copy of IF.
 
-Contributions to the framework itself can be submitted by PR to the relevant IF repository, or to a forked copy. As long as you provide a link that allows the judges to see precisely the code you want to be judged, it is ok. Please make it very clear in any PR that it represents a hackathon submission. Note that even if we like your changes - even if you win a prize - there is no guarantee the PR will be merged in.
+Contributions to the framework itself can be submitted by PR to your own forked copy of the IF repository. As long as you provide a link that allows the judges to see precisely the code you want to be judged, it is ok. Please make it very clear in any PR that it represents a hackathon submission. Note that even if we like your changes - even if you win a prize - there is no guarantee the PR will be merged in upstream.
 
 Content contributions can also be managed in your own Github repository or other suitable platform (you can, for example, publish to your own website, substack, blog etc) and provide the link, as long as judges can freely read it without requiring any sign-up, subscriptions or payment.
 
