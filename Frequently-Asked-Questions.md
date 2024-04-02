@@ -110,6 +110,10 @@ Video submissions and content provided on the GitHub issue will be used by the j
 
 Video submissions should be uploaded to YouTube and linked from there in your submission.
 
+## Can I submit for more than one prize category?
+
+You are only able to submit for one category, if your project spans multiple please chose the one where the judging criteria best demonstrate the strength of your submission.
+
 ## How can we submit code?
 
 For plugins, you should commit code to your own Github repository, and *not* raise pull requests against the IF core repositories. Your plugins should live entirely in a repository that you control. You can then run your plugin from IF by following the instructions [here](https://if.greensoftware.foundation/developers/how-to-build-plugins#step-4-load-your-plugin-into-if). 
