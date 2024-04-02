@@ -11,7 +11,7 @@ Please familiarise yourself with the [Prizes & Judging criteria](https://github.
 > [!WARNING]  
 > **The deadline for submissions is 8 April 2024 at 23:59 UTC.**
 
-[![Screenshot 2024-04-02 at 13 27 26](https://github.com/Green-Software-Foundation/hack/assets/11027021/671a0633-03c2-4b79-b7ec-67222f055f49)](https://drive.google.com/file/d/10chTnIIUKbajPP8m1-b8MKeYyKmTY-lD/view?usp=sharing)
+<a href="https://drive.google.com/file/d/10chTnIIUKbajPP8m1-b8MKeYyKmTY-lD/view?usp=sharing" target="_blank">![Screenshot 2024-04-02 at 13 27 26](https://github.com/Green-Software-Foundation/hack/assets/11027021/671a0633-03c2-4b79-b7ec-67222f055f49)</a>
 
 ## 1. Prepare a video submission
 
